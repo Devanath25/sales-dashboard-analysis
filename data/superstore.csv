@@ -1,0 +1,1001 @@
+Order ID,Order Date,Ship Date,Customer Name,Segment,Region,Category,Sub-Category,Product Name,Sales,Quantity,Discount,Profit
+CA-2021-103278,2022-07-18,2022-07-20,Customer_29,Consumer,East,Technology,Accessories,Accessories Product 38,2115.39,1,0.0,350.29
+CA-2021-173563,2022-02-12,2022-02-18,Customer_84,Home Office,South,Furniture,Tables,Tables Product 38,1398.17,14,0.0,458.1
+CA-2022-191506,2023-05-16,2023-05-19,Customer_36,Consumer,West,Office Supplies,Appliances,Appliances Product 6,1905.84,6,0.3,-470.39
+CA-2023-105695,2023-07-30,2023-08-04,Customer_16,Corporate,East,Technology,Machines,Machines Product 41,3096.41,14,0.1,381.5
+CA-2021-106006,2024-09-16,2024-09-18,Customer_99,Corporate,East,Furniture,Bookcases,Bookcases Product 25,1397.09,11,0.3,-336.07
+CA-2023-146566,2022-03-06,2022-03-12,Customer_35,Home Office,East,Technology,Copiers,Copiers Product 35,3648.34,3,0.15,-40.73
+CA-2022-189733,2022-10-27,2022-11-03,Customer_99,Consumer,West,Furniture,Labels,Labels Product 26,1346.03,4,0.2,84.68
+CA-2023-127869,2024-09-04,2024-09-08,Customer_51,Home Office,South,Furniture,Labels,Labels Product 9,1240.67,9,0.2,-150.34
+CA-2024-176484,2023-03-29,2023-04-01,Customer_29,Consumer,South,Furniture,Bookcases,Bookcases Product 8,772.68,3,0.3,-112.7
+CA-2021-150432,2023-02-21,2023-02-26,Customer_60,Home Office,Central,Technology,Accessories,Accessories Product 44,3606.4,11,0.2,91.11
+CA-2023-114621,2022-08-25,2022-08-29,Customer_21,Corporate,East,Technology,Machines,Machines Product 33,3812.19,9,0.0,1376.79
+CA-2023-183748,2023-11-06,2023-11-11,Customer_26,Consumer,Central,Furniture,Furnishings,Furnishings Product 50,4612.95,1,0.2,-474.0
+CA-2021-114662,2023-01-14,2023-01-21,Customer_40,Consumer,East,Furniture,Furnishings,Furnishings Product 6,437.41,8,0.3,-144.01
+CA-2022-116828,2024-09-13,2024-09-17,Customer_71,Consumer,Central,Technology,Phones,Phones Product 14,4645.28,13,0.25,-316.06
+CA-2023-152296,2024-10-07,2024-10-13,Customer_48,Corporate,South,Furniture,Chairs,Chairs Product 15,329.49,1,0.2,-11.14
+CA-2022-100942,2021-05-26,2021-06-01,Customer_81,Consumer,West,Furniture,Bookcases,Bookcases Product 22,363.58,4,0.1,54.79
+CA-2022-170678,2021-09-28,2021-10-04,Customer_74,Home Office,South,Furniture,Tables,Tables Product 27,960.15,2,0.25,-139.88
+CA-2024-153883,2023-08-15,2023-08-22,Customer_94,Consumer,East,Furniture,Tables,Tables Product 47,1703.12,14,0.0,297.36
+CA-2022-170292,2023-07-08,2023-07-10,Customer_55,Consumer,Central,Office Supplies,Binders,Binders Product 5,2221.22,14,0.3,-410.71
+CA-2021-185477,2024-01-13,2024-01-20,Customer_2,Consumer,West,Furniture,Tables,Tables Product 32,2411.98,14,0.15,351.5
+CA-2022-149672,2021-01-05,2021-01-09,Customer_34,Corporate,Central,Office Supplies,Paper,Paper Product 47,4977.16,9,0.25,-296.03
+CA-2022-124890,2022-08-31,2022-09-02,Customer_8,Home Office,East,Technology,Machines,Machines Product 4,260.21,8,0.2,19.73
+CA-2022-107455,2023-11-07,2023-11-08,Customer_24,Consumer,East,Technology,Copiers,Copiers Product 26,608.23,10,0.05,120.84
+CA-2021-181183,2021-06-17,2021-06-21,Customer_85,Home Office,Central,Office Supplies,Binders,Binders Product 43,3583.8,4,0.1,246.34
+CA-2023-159929,2022-10-10,2022-10-17,Customer_10,Consumer,South,Technology,Accessories,Accessories Product 5,2692.8,9,0.1,-27.64
+CA-2023-109016,2022-05-16,2022-05-19,Customer_37,Consumer,South,Technology,Machines,Machines Product 40,4919.43,13,0.25,-572.22
+CA-2023-186951,2021-08-01,2021-08-03,Customer_34,Consumer,East,Technology,Copiers,Copiers Product 18,1415.96,4,0.25,-243.74
+CA-2023-166244,2023-09-28,2023-10-01,Customer_7,Consumer,South,Office Supplies,Appliances,Appliances Product 1,1674.45,3,0.25,31.71
+CA-2022-197154,2023-06-24,2023-06-29,Customer_91,Corporate,East,Furniture,Bookcases,Bookcases Product 45,4520.6,9,0.0,1583.92
+CA-2022-156333,2021-09-19,2021-09-20,Customer_40,Corporate,East,Office Supplies,Binders,Binders Product 44,1255.15,2,0.1,230.99
+CA-2024-181351,2021-11-13,2021-11-15,Customer_21,Consumer,South,Furniture,Chairs,Chairs Product 48,4623.19,13,0.15,534.77
+CA-2022-134970,2021-11-23,2021-11-30,Customer_90,Consumer,South,Furniture,Tables,Tables Product 15,1005.87,8,0.1,41.8
+CA-2022-129219,2021-02-18,2021-02-24,Customer_25,Corporate,Central,Office Supplies,Art,Art Product 5,4834.78,5,0.1,688.69
+CA-2024-189065,2024-01-04,2024-01-07,Customer_4,Consumer,Central,Furniture,Furnishings,Furnishings Product 17,200.9,10,0.15,-4.28
+CA-2023-157199,2024-05-26,2024-05-31,Customer_15,Corporate,West,Office Supplies,Appliances,Appliances Product 46,2185.93,9,0.3,-411.97
+CA-2022-147739,2023-06-03,2023-06-04,Customer_86,Corporate,Central,Technology,Accessories,Accessories Product 47,4501.23,9,0.1,675.49
+CA-2023-152743,2024-11-28,2024-12-01,Customer_71,Consumer,West,Office Supplies,Paper,Paper Product 25,3389.82,3,0.2,-99.21
+CA-2024-171819,2021-01-01,2021-01-04,Customer_37,Consumer,South,Technology,Machines,Machines Product 30,2214.51,11,0.05,394.96
+CA-2022-186356,2021-06-23,2021-06-26,Customer_66,Home Office,Central,Furniture,Chairs,Chairs Product 44,1558.99,13,0.05,107.89
+CA-2021-132092,2023-09-01,2023-09-06,Customer_99,Consumer,South,Office Supplies,Paper,Paper Product 37,980.23,12,0.15,22.85
+CA-2022-119342,2024-09-05,2024-09-11,Customer_1,Consumer,South,Furniture,Chairs,Chairs Product 45,2594.61,1,0.2,-324.95
+CA-2021-159829,2021-10-01,2021-10-08,Customer_60,Home Office,Central,Office Supplies,Supplies,Supplies Product 47,4461.18,7,0.3,-347.72
+CA-2024-120861,2023-08-31,2023-09-04,Customer_34,Consumer,Central,Technology,Phones,Phones Product 41,1203.84,8,0.0,378.08
+CA-2022-135614,2022-11-19,2022-11-22,Customer_70,Consumer,West,Furniture,Chairs,Chairs Product 25,3472.81,12,0.05,153.74
+CA-2024-143369,2024-01-17,2024-01-21,Customer_54,Consumer,West,Office Supplies,Fasteners,Fasteners Product 50,2924.56,12,0.0,1044.13
+CA-2024-162518,2021-01-13,2021-01-16,Customer_39,Corporate,South,Technology,Copiers,Copiers Product 32,1104.91,7,0.15,-128.49
+CA-2023-187670,2024-10-22,2024-10-29,Customer_52,Home Office,West,Office Supplies,Binders,Binders Product 40,2675.28,7,0.2,-82.08
+CA-2021-111003,2024-08-09,2024-08-13,Customer_18,Corporate,West,Furniture,Labels,Labels Product 25,1643.49,8,0.1,84.23
+CA-2024-136471,2023-05-14,2023-05-17,Customer_11,Corporate,East,Technology,Accessories,Accessories Product 23,1128.87,2,0.3,-70.91
+CA-2021-198858,2021-03-05,2021-03-07,Customer_26,Consumer,West,Furniture,Chairs,Chairs Product 31,3350.6,10,0.05,551.21
+CA-2023-148351,2021-12-10,2021-12-15,Customer_78,Home Office,East,Furniture,Labels,Labels Product 7,2897.64,5,0.2,9.28
+CA-2024-151990,2022-02-11,2022-02-12,Customer_76,Home Office,West,Furniture,Labels,Labels Product 44,3006.05,2,0.3,-164.87
+CA-2021-145508,2023-12-28,2024-01-01,Customer_85,Corporate,East,Technology,Machines,Machines Product 1,4249.38,14,0.15,-396.63
+CA-2023-183307,2023-07-31,2023-08-06,Customer_20,Corporate,West,Technology,Machines,Machines Product 40,4042.91,9,0.3,-828.6
+CA-2024-195817,2024-04-28,2024-05-01,Customer_42,Consumer,East,Office Supplies,Fasteners,Fasteners Product 16,3754.88,10,0.2,1.71
+CA-2023-103761,2023-10-10,2023-10-17,Customer_42,Consumer,South,Furniture,Labels,Labels Product 17,1708.29,10,0.25,-18.74
+CA-2021-167715,2022-01-27,2022-01-28,Customer_31,Home Office,South,Office Supplies,Supplies,Supplies Product 49,1209.22,8,0.25,-74.3
+CA-2024-102260,2021-07-10,2021-07-13,Customer_29,Corporate,West,Office Supplies,Paper,Paper Product 38,1851.41,9,0.2,-179.35
+CA-2023-146112,2024-12-10,2024-12-14,Customer_35,Corporate,Central,Furniture,Bookcases,Bookcases Product 47,971.0,2,0.25,-110.93
+CA-2022-125105,2022-03-20,2022-03-26,Customer_62,Corporate,Central,Furniture,Chairs,Chairs Product 19,1145.14,3,0.1,-52.4
+CA-2022-135954,2021-04-04,2021-04-05,Customer_71,Corporate,West,Technology,Phones,Phones Product 7,4364.87,10,0.1,396.41
+CA-2024-144657,2022-01-13,2022-01-14,Customer_33,Corporate,East,Furniture,Tables,Tables Product 32,379.67,11,0.25,-98.3
+CA-2022-173772,2022-09-15,2022-09-16,Customer_32,Consumer,South,Technology,Copiers,Copiers Product 50,2617.64,8,0.15,-93.7
+CA-2024-140026,2024-03-10,2024-03-15,Customer_8,Home Office,East,Furniture,Chairs,Chairs Product 17,3305.54,3,0.05,255.0
+CA-2021-120517,2021-01-06,2021-01-10,Customer_58,Home Office,South,Office Supplies,Appliances,Appliances Product 15,1447.64,5,0.25,-24.78
+CA-2021-190096,2022-04-24,2022-04-27,Customer_81,Home Office,West,Office Supplies,Appliances,Appliances Product 35,1131.8,3,0.1,224.08
+CA-2021-107816,2021-12-06,2021-12-13,Customer_40,Home Office,Central,Office Supplies,Appliances,Appliances Product 30,3446.5,12,0.15,543.87
+CA-2024-157377,2021-06-14,2021-06-19,Customer_6,Corporate,Central,Technology,Machines,Machines Product 2,465.72,11,0.3,-42.77
+CA-2021-188117,2022-07-06,2022-07-11,Customer_6,Consumer,South,Technology,Phones,Phones Product 18,915.63,10,0.15,59.91
+CA-2024-111959,2023-08-21,2023-08-24,Customer_53,Corporate,Central,Technology,Accessories,Accessories Product 11,1655.72,12,0.15,-63.8
+CA-2024-199680,2024-02-01,2024-02-02,Customer_59,Consumer,Central,Office Supplies,Envelopes,Envelopes Product 8,4851.22,7,0.3,-949.0
+CA-2021-186200,2024-01-17,2024-01-21,Customer_53,Consumer,West,Technology,Machines,Machines Product 40,3784.65,11,0.15,389.81
+CA-2022-135003,2024-01-30,2024-02-01,Customer_37,Corporate,South,Furniture,Bookcases,Bookcases Product 41,3048.27,4,0.25,-693.44
+CA-2021-172384,2023-04-16,2023-04-17,Customer_29,Consumer,South,Furniture,Chairs,Chairs Product 32,4663.94,5,0.2,54.21
+CA-2024-163242,2023-08-26,2023-08-28,Customer_59,Home Office,West,Office Supplies,Binders,Binders Product 39,2546.12,3,0.3,-837.82
+CA-2024-144548,2023-11-06,2023-11-09,Customer_1,Corporate,Central,Technology,Phones,Phones Product 10,2238.27,8,0.1,111.31
+CA-2024-159682,2022-10-22,2022-10-29,Customer_25,Home Office,West,Technology,Phones,Phones Product 15,4281.5,7,0.0,836.83
+CA-2024-192435,2023-02-20,2023-02-24,Customer_85,Home Office,West,Office Supplies,Appliances,Appliances Product 9,2516.43,10,0.1,530.74
+CA-2024-113069,2023-12-14,2023-12-18,Customer_2,Home Office,West,Office Supplies,Art,Art Product 42,4850.08,2,0.15,530.88
+CA-2023-144375,2024-06-30,2024-07-06,Customer_51,Home Office,East,Office Supplies,Art,Art Product 44,4298.12,7,0.1,593.31
+CA-2024-170912,2021-03-15,2021-03-20,Customer_9,Consumer,Central,Furniture,Bookcases,Bookcases Product 28,4891.91,13,0.25,-312.26
+CA-2021-158153,2021-12-07,2021-12-13,Customer_39,Consumer,East,Office Supplies,Art,Art Product 4,1473.91,6,0.15,-119.87
+CA-2024-174177,2024-10-28,2024-11-04,Customer_24,Consumer,West,Furniture,Furnishings,Furnishings Product 25,3102.35,4,0.15,461.78
+CA-2022-130433,2023-08-03,2023-08-09,Customer_33,Corporate,Central,Technology,Accessories,Accessories Product 30,4507.04,11,0.2,-687.81
+CA-2024-145293,2024-04-18,2024-04-21,Customer_82,Corporate,Central,Office Supplies,Art,Art Product 20,1004.09,7,0.3,-205.88
+CA-2022-149986,2024-03-17,2024-03-20,Customer_74,Corporate,Central,Furniture,Tables,Tables Product 18,50.41,14,0.25,-2.09
+CA-2021-179482,2023-10-15,2023-10-22,Customer_37,Consumer,Central,Furniture,Chairs,Chairs Product 40,1260.63,13,0.25,-56.42
+CA-2022-182345,2021-07-18,2021-07-24,Customer_83,Consumer,Central,Office Supplies,Appliances,Appliances Product 38,1830.66,3,0.0,682.63
+CA-2023-197973,2023-05-01,2023-05-03,Customer_26,Consumer,Central,Technology,Machines,Machines Product 11,1292.28,14,0.15,213.5
+CA-2023-197853,2022-11-25,2022-12-02,Customer_15,Corporate,East,Furniture,Chairs,Chairs Product 44,3623.84,7,0.3,-393.63
+CA-2023-111836,2023-03-20,2023-03-21,Customer_34,Home Office,East,Office Supplies,Envelopes,Envelopes Product 44,3747.57,5,0.2,-321.14
+CA-2023-114201,2024-10-14,2024-10-16,Customer_61,Consumer,Central,Technology,Copiers,Copiers Product 42,325.45,14,0.15,48.11
+CA-2023-185097,2023-04-17,2023-04-18,Customer_18,Consumer,East,Office Supplies,Fasteners,Fasteners Product 8,494.99,9,0.05,70.09
+CA-2023-187881,2024-11-27,2024-12-02,Customer_54,Home Office,West,Office Supplies,Paper,Paper Product 7,4170.13,10,0.15,653.53
+CA-2023-104288,2024-11-14,2024-11-17,Customer_28,Corporate,South,Furniture,Labels,Labels Product 7,4904.83,6,0.2,345.83
+CA-2023-107936,2023-03-27,2023-03-30,Customer_25,Consumer,South,Furniture,Chairs,Chairs Product 42,3201.07,1,0.0,1075.68
+CA-2022-116505,2024-03-02,2024-03-04,Customer_9,Home Office,West,Technology,Copiers,Copiers Product 15,1649.51,3,0.3,-131.7
+CA-2021-136342,2021-10-24,2021-10-26,Customer_70,Corporate,West,Furniture,Bookcases,Bookcases Product 9,84.15,13,0.3,-23.45
+CA-2023-102068,2021-12-23,2021-12-26,Customer_7,Consumer,South,Technology,Accessories,Accessories Product 48,327.15,8,0.3,-78.97
+CA-2021-159245,2023-10-29,2023-10-31,Customer_79,Consumer,Central,Office Supplies,Paper,Paper Product 2,313.52,8,0.3,-71.96
+CA-2021-164260,2024-12-29,2025-01-02,Customer_10,Consumer,Central,Technology,Copiers,Copiers Product 5,639.7,10,0.25,-63.58
+CA-2023-149925,2024-05-08,2024-05-13,Customer_38,Corporate,South,Furniture,Bookcases,Bookcases Product 42,3258.07,13,0.2,52.95
+CA-2022-156370,2023-07-14,2023-07-16,Customer_53,Corporate,South,Office Supplies,Fasteners,Fasteners Product 47,484.48,7,0.1,72.45
+CA-2023-120006,2024-11-07,2024-11-11,Customer_9,Consumer,East,Furniture,Tables,Tables Product 7,3725.5,6,0.3,-1158.5
+CA-2021-176869,2024-02-25,2024-03-01,Customer_43,Home Office,East,Office Supplies,Envelopes,Envelopes Product 43,4706.24,7,0.3,-354.13
+CA-2021-137700,2024-05-14,2024-05-17,Customer_46,Consumer,West,Furniture,Tables,Tables Product 15,4237.9,6,0.3,-776.05
+CA-2021-199956,2022-07-25,2022-07-30,Customer_29,Corporate,East,Technology,Machines,Machines Product 2,910.28,12,0.3,-234.22
+CA-2023-146009,2021-01-13,2021-01-15,Customer_19,Home Office,South,Furniture,Chairs,Chairs Product 48,3169.53,1,0.0,1026.4
+CA-2022-149308,2023-05-10,2023-05-14,Customer_44,Consumer,Central,Office Supplies,Paper,Paper Product 21,3886.41,10,0.2,-678.23
+CA-2021-120392,2021-11-19,2021-11-26,Customer_80,Consumer,East,Office Supplies,Fasteners,Fasteners Product 43,2125.83,10,0.15,-1.58
+CA-2022-198951,2023-11-16,2023-11-17,Customer_45,Corporate,East,Office Supplies,Paper,Paper Product 44,2969.74,9,0.25,-541.9
+CA-2022-151807,2024-05-12,2024-05-13,Customer_1,Consumer,Central,Furniture,Chairs,Chairs Product 49,1285.04,6,0.0,131.48
+CA-2024-123028,2021-09-22,2021-09-26,Customer_69,Home Office,West,Technology,Machines,Machines Product 5,1991.39,12,0.0,459.74
+CA-2024-110205,2022-10-04,2022-10-09,Customer_55,Home Office,South,Technology,Phones,Phones Product 19,584.72,1,0.1,0.91
+CA-2024-190388,2023-01-12,2023-01-13,Customer_56,Consumer,West,Office Supplies,Supplies,Supplies Product 26,2624.57,7,0.3,-674.3
+CA-2023-129041,2022-11-14,2022-11-21,Customer_22,Consumer,East,Technology,Copiers,Copiers Product 50,1753.38,12,0.3,-274.17
+CA-2022-130968,2021-07-30,2021-08-01,Customer_33,Consumer,West,Technology,Copiers,Copiers Product 49,3798.17,2,0.05,1178.91
+CA-2024-160811,2024-02-29,2024-03-07,Customer_75,Corporate,Central,Technology,Machines,Machines Product 10,2204.42,8,0.15,142.0
+CA-2023-177518,2021-04-26,2021-04-29,Customer_65,Consumer,Central,Office Supplies,Fasteners,Fasteners Product 3,293.88,14,0.1,-7.93
+CA-2021-180610,2024-05-01,2024-05-06,Customer_50,Corporate,East,Office Supplies,Art,Art Product 37,3262.67,6,0.2,-186.99
+CA-2022-108109,2023-07-12,2023-07-13,Customer_44,Home Office,East,Technology,Copiers,Copiers Product 3,1246.24,8,0.15,40.15
+CA-2022-147696,2023-02-03,2023-02-06,Customer_50,Corporate,Central,Technology,Accessories,Accessories Product 41,3240.05,2,0.1,-70.14
+CA-2024-137243,2022-06-01,2022-06-07,Customer_85,Home Office,West,Office Supplies,Appliances,Appliances Product 38,3321.42,6,0.1,798.17
+CA-2024-116901,2024-05-03,2024-05-09,Customer_11,Corporate,South,Technology,Machines,Machines Product 9,3353.88,14,0.25,80.99
+CA-2021-184675,2024-10-05,2024-10-09,Customer_66,Corporate,East,Office Supplies,Envelopes,Envelopes Product 12,4756.33,6,0.3,-970.86
+CA-2022-118030,2021-11-14,2021-11-15,Customer_38,Consumer,East,Technology,Machines,Machines Product 50,3093.98,10,0.15,-243.57
+CA-2022-190812,2024-07-03,2024-07-10,Customer_22,Home Office,South,Furniture,Tables,Tables Product 24,3385.05,4,0.15,196.94
+CA-2024-130671,2023-12-30,2024-01-01,Customer_40,Corporate,West,Office Supplies,Paper,Paper Product 37,4922.35,8,0.3,-1306.73
+CA-2024-165916,2023-12-17,2023-12-21,Customer_21,Consumer,West,Office Supplies,Appliances,Appliances Product 42,2408.15,6,0.2,193.35
+CA-2021-137363,2021-06-21,2021-06-28,Customer_21,Corporate,South,Technology,Copiers,Copiers Product 28,467.65,4,0.3,-100.39
+CA-2023-103495,2023-04-30,2023-05-01,Customer_51,Home Office,Central,Furniture,Tables,Tables Product 6,1880.81,1,0.1,431.17
+CA-2023-119142,2021-10-09,2021-10-10,Customer_37,Corporate,West,Technology,Phones,Phones Product 29,3080.59,2,0.0,544.58
+CA-2022-171932,2024-05-31,2024-06-05,Customer_55,Consumer,Central,Furniture,Labels,Labels Product 8,248.27,7,0.25,-9.14
+CA-2024-108232,2021-08-16,2021-08-23,Customer_64,Home Office,East,Technology,Copiers,Copiers Product 46,726.45,7,0.0,206.63
+CA-2022-174798,2023-05-04,2023-05-06,Customer_86,Home Office,East,Technology,Machines,Machines Product 5,4767.48,9,0.2,171.27
+CA-2021-151177,2023-08-21,2023-08-22,Customer_82,Corporate,Central,Office Supplies,Paper,Paper Product 2,1791.9,2,0.1,40.03
+CA-2021-176271,2022-11-12,2022-11-14,Customer_6,Corporate,Central,Technology,Copiers,Copiers Product 50,3426.57,12,0.15,221.08
+CA-2022-108270,2023-07-27,2023-07-28,Customer_38,Consumer,East,Furniture,Bookcases,Bookcases Product 21,4667.52,9,0.15,801.58
+CA-2024-133202,2021-03-16,2021-03-23,Customer_83,Consumer,Central,Office Supplies,Art,Art Product 50,248.54,11,0.1,7.94
+CA-2023-157272,2023-03-31,2023-04-06,Customer_57,Corporate,Central,Furniture,Tables,Tables Product 45,2492.64,13,0.2,-299.08
+CA-2021-195300,2023-05-20,2023-05-21,Customer_56,Home Office,West,Technology,Machines,Machines Product 21,521.96,6,0.25,-97.25
+CA-2024-178986,2023-05-23,2023-05-25,Customer_89,Corporate,Central,Office Supplies,Appliances,Appliances Product 47,4351.49,6,0.2,432.73
+CA-2023-183816,2021-04-28,2021-04-29,Customer_86,Home Office,South,Office Supplies,Supplies,Supplies Product 48,3400.26,1,0.05,950.72
+CA-2024-104561,2021-09-16,2021-09-17,Customer_31,Home Office,Central,Office Supplies,Fasteners,Fasteners Product 37,171.6,3,0.25,-24.03
+CA-2023-148760,2023-06-29,2023-07-06,Customer_10,Home Office,West,Technology,Machines,Machines Product 26,1578.78,5,0.05,494.4
+CA-2021-196426,2022-01-17,2022-01-21,Customer_67,Corporate,East,Office Supplies,Art,Art Product 17,3523.15,4,0.2,-402.79
+CA-2024-126237,2021-09-09,2021-09-11,Customer_10,Corporate,West,Technology,Phones,Phones Product 6,4054.46,14,0.1,609.6
+CA-2021-172089,2024-01-16,2024-01-19,Customer_39,Consumer,West,Office Supplies,Supplies,Supplies Product 15,615.6,4,0.3,-189.81
+CA-2024-103445,2023-01-10,2023-01-15,Customer_74,Corporate,South,Technology,Copiers,Copiers Product 40,4422.39,2,0.1,307.13
+CA-2024-168903,2023-04-22,2023-04-29,Customer_53,Home Office,East,Furniture,Labels,Labels Product 42,380.08,8,0.25,-45.53
+CA-2022-172260,2024-08-03,2024-08-08,Customer_24,Consumer,South,Technology,Accessories,Accessories Product 8,2595.33,5,0.05,190.99
+CA-2022-145353,2023-11-29,2023-12-02,Customer_11,Corporate,West,Technology,Machines,Machines Product 9,3128.86,10,0.2,-538.07
+CA-2022-177569,2024-04-04,2024-04-06,Customer_22,Home Office,Central,Technology,Accessories,Accessories Product 2,415.3,11,0.3,-73.5
+CA-2022-174991,2023-05-04,2023-05-09,Customer_82,Consumer,South,Technology,Machines,Machines Product 42,4783.68,8,0.05,1274.4
+CA-2024-138985,2023-07-18,2023-07-19,Customer_89,Consumer,West,Office Supplies,Fasteners,Fasteners Product 31,2327.57,6,0.2,-365.19
+CA-2023-196233,2022-12-09,2022-12-13,Customer_17,Corporate,East,Office Supplies,Binders,Binders Product 30,621.38,8,0.05,41.8
+CA-2021-138038,2023-02-26,2023-03-05,Customer_79,Corporate,West,Furniture,Labels,Labels Product 37,3608.43,4,0.3,-1090.46
+CA-2024-165373,2022-09-24,2022-09-28,Customer_3,Consumer,South,Technology,Phones,Phones Product 16,1083.57,6,0.0,124.79
+CA-2024-178317,2024-09-01,2024-09-07,Customer_61,Corporate,East,Furniture,Tables,Tables Product 9,4413.45,12,0.1,790.7
+CA-2023-105930,2023-04-01,2023-04-02,Customer_73,Home Office,West,Office Supplies,Supplies,Supplies Product 19,376.92,9,0.15,39.32
+CA-2023-181689,2024-10-25,2024-10-30,Customer_16,Consumer,East,Office Supplies,Envelopes,Envelopes Product 22,2793.58,6,0.3,-856.85
+CA-2024-165546,2021-03-24,2021-03-25,Customer_5,Consumer,Central,Office Supplies,Supplies,Supplies Product 30,753.21,9,0.05,92.94
+CA-2023-121299,2023-03-16,2023-03-21,Customer_95,Corporate,Central,Technology,Phones,Phones Product 46,2818.99,8,0.3,-972.58
+CA-2023-188317,2021-08-13,2021-08-17,Customer_75,Corporate,East,Technology,Phones,Phones Product 17,4835.68,13,0.3,-853.29
+CA-2022-194555,2021-04-16,2021-04-21,Customer_62,Consumer,South,Furniture,Chairs,Chairs Product 3,2867.13,12,0.0,450.81
+CA-2024-141116,2023-05-08,2023-05-10,Customer_53,Home Office,West,Office Supplies,Supplies,Supplies Product 50,3061.28,8,0.3,-292.31
+CA-2021-192507,2021-10-10,2021-10-15,Customer_27,Home Office,Central,Technology,Phones,Phones Product 34,1890.36,3,0.15,280.98
+CA-2023-171601,2022-12-27,2023-01-02,Customer_99,Home Office,Central,Technology,Phones,Phones Product 13,4787.11,5,0.2,-528.74
+CA-2023-137880,2024-12-14,2024-12-16,Customer_89,Home Office,South,Office Supplies,Fasteners,Fasteners Product 23,2806.83,13,0.25,-541.61
+CA-2021-175166,2024-10-17,2024-10-22,Customer_49,Corporate,Central,Furniture,Labels,Labels Product 3,1445.28,12,0.0,294.71
+CA-2024-185979,2022-06-10,2022-06-16,Customer_62,Consumer,West,Technology,Machines,Machines Product 36,3483.89,3,0.0,991.87
+CA-2022-131779,2021-04-14,2021-04-20,Customer_68,Consumer,West,Furniture,Bookcases,Bookcases Product 27,1658.17,8,0.0,504.68
+CA-2022-100679,2024-02-02,2024-02-04,Customer_53,Home Office,South,Office Supplies,Paper,Paper Product 13,3782.0,5,0.1,134.73
+CA-2021-111725,2024-08-28,2024-09-02,Customer_30,Home Office,East,Furniture,Tables,Tables Product 12,4670.27,1,0.3,-1078.37
+CA-2024-124420,2022-08-16,2022-08-17,Customer_2,Corporate,East,Office Supplies,Envelopes,Envelopes Product 30,4945.61,9,0.2,-256.31
+CA-2022-166088,2023-08-17,2023-08-20,Customer_25,Consumer,Central,Furniture,Tables,Tables Product 42,1293.75,3,0.0,415.27
+CA-2023-174420,2024-10-13,2024-10-20,Customer_25,Consumer,South,Office Supplies,Supplies,Supplies Product 21,442.82,11,0.0,68.83
+CA-2022-162580,2022-10-25,2022-10-27,Customer_1,Corporate,South,Furniture,Tables,Tables Product 49,1342.3,6,0.1,167.44
+CA-2021-134282,2024-08-31,2024-09-03,Customer_89,Consumer,East,Technology,Accessories,Accessories Product 30,1540.96,7,0.25,-191.45
+CA-2023-190477,2021-08-29,2021-09-04,Customer_38,Corporate,West,Furniture,Chairs,Chairs Product 31,774.4,12,0.2,-68.08
+CA-2024-199267,2024-01-06,2024-01-13,Customer_86,Consumer,West,Technology,Accessories,Accessories Product 34,2239.27,12,0.1,-59.5
+CA-2021-108094,2024-01-27,2024-02-01,Customer_26,Home Office,West,Furniture,Labels,Labels Product 34,2214.78,11,0.05,531.71
+CA-2024-111919,2023-11-12,2023-11-16,Customer_8,Corporate,West,Technology,Phones,Phones Product 30,2823.92,9,0.15,216.96
+CA-2023-194801,2021-02-14,2021-02-18,Customer_33,Consumer,West,Technology,Accessories,Accessories Product 3,2124.25,12,0.0,557.29
+CA-2021-109046,2023-08-25,2023-08-26,Customer_37,Corporate,West,Furniture,Tables,Tables Product 24,4964.35,7,0.15,674.59
+CA-2024-149236,2021-06-14,2021-06-20,Customer_85,Home Office,West,Technology,Machines,Machines Product 8,900.58,9,0.15,30.31
+CA-2022-100455,2021-02-16,2021-02-19,Customer_60,Home Office,South,Technology,Phones,Phones Product 15,1245.09,6,0.05,134.09
+CA-2021-104222,2024-09-14,2024-09-18,Customer_79,Consumer,West,Furniture,Bookcases,Bookcases Product 7,2973.78,8,0.2,4.78
+CA-2021-132077,2021-04-01,2021-04-05,Customer_57,Consumer,West,Furniture,Chairs,Chairs Product 33,4967.48,4,0.3,-372.96
+CA-2023-175690,2024-05-09,2024-05-16,Customer_87,Corporate,West,Office Supplies,Binders,Binders Product 43,2611.04,7,0.1,84.98
+CA-2022-182050,2024-10-22,2024-10-26,Customer_72,Corporate,East,Office Supplies,Paper,Paper Product 43,1911.96,9,0.1,303.8
+CA-2024-119558,2022-09-07,2022-09-11,Customer_24,Home Office,South,Furniture,Chairs,Chairs Product 20,4289.13,3,0.3,-905.4
+CA-2021-173713,2023-04-26,2023-04-30,Customer_72,Home Office,West,Office Supplies,Binders,Binders Product 17,1024.65,11,0.0,385.95
+CA-2023-112119,2024-01-02,2024-01-08,Customer_25,Consumer,Central,Office Supplies,Paper,Paper Product 39,3018.58,14,0.0,472.25
+CA-2022-162835,2022-03-04,2022-03-11,Customer_43,Corporate,East,Furniture,Chairs,Chairs Product 48,595.41,13,0.15,88.91
+CA-2022-151987,2022-05-06,2022-05-11,Customer_42,Corporate,South,Office Supplies,Supplies,Supplies Product 42,1802.71,5,0.1,187.2
+CA-2024-161080,2021-07-21,2021-07-28,Customer_93,Corporate,Central,Furniture,Labels,Labels Product 21,2075.51,10,0.3,-588.65
+CA-2022-102125,2022-06-19,2022-06-24,Customer_75,Home Office,South,Office Supplies,Binders,Binders Product 13,1656.03,7,0.2,82.82
+CA-2024-172173,2024-09-02,2024-09-08,Customer_44,Corporate,South,Technology,Phones,Phones Product 30,849.49,13,0.1,0.66
+CA-2024-124123,2024-01-16,2024-01-22,Customer_8,Home Office,East,Furniture,Bookcases,Bookcases Product 49,41.86,3,0.3,-6.73
+CA-2021-192690,2021-11-06,2021-11-07,Customer_28,Home Office,South,Office Supplies,Appliances,Appliances Product 40,3192.27,10,0.15,232.35
+CA-2021-100866,2023-12-26,2023-12-31,Customer_53,Consumer,East,Technology,Machines,Machines Product 35,4887.62,1,0.2,214.8
+CA-2024-123496,2021-08-08,2021-08-09,Customer_68,Consumer,West,Furniture,Furnishings,Furnishings Product 34,1269.57,6,0.1,239.29
+CA-2021-148896,2023-04-12,2023-04-16,Customer_73,Consumer,West,Office Supplies,Paper,Paper Product 6,3272.14,14,0.25,-154.2
+CA-2021-153120,2023-02-16,2023-02-20,Customer_71,Corporate,East,Technology,Accessories,Accessories Product 45,865.2,8,0.3,-190.19
+CA-2023-174167,2021-07-15,2021-07-20,Customer_6,Consumer,West,Technology,Phones,Phones Product 18,242.34,2,0.25,0.65
+CA-2021-123508,2022-10-07,2022-10-08,Customer_27,Home Office,West,Technology,Phones,Phones Product 5,1503.39,10,0.05,293.17
+CA-2024-188740,2024-01-13,2024-01-16,Customer_50,Home Office,West,Technology,Accessories,Accessories Product 33,3729.83,6,0.0,482.29
+CA-2022-109963,2022-11-29,2022-12-04,Customer_99,Home Office,South,Office Supplies,Appliances,Appliances Product 41,1373.9,8,0.15,-77.71
+CA-2024-156603,2022-01-16,2022-01-22,Customer_75,Home Office,South,Furniture,Furnishings,Furnishings Product 19,3992.3,12,0.0,497.49
+CA-2022-149807,2024-12-28,2025-01-04,Customer_82,Consumer,South,Office Supplies,Envelopes,Envelopes Product 7,466.69,5,0.15,-7.95
+CA-2023-113399,2021-09-29,2021-09-30,Customer_24,Corporate,South,Technology,Phones,Phones Product 7,141.05,6,0.2,-24.27
+CA-2023-150493,2021-01-26,2021-01-29,Customer_53,Corporate,East,Technology,Copiers,Copiers Product 37,2610.31,11,0.15,-193.55
+CA-2023-139469,2022-07-04,2022-07-08,Customer_19,Consumer,West,Office Supplies,Envelopes,Envelopes Product 27,1505.76,13,0.0,313.71
+CA-2022-194489,2024-07-04,2024-07-08,Customer_77,Home Office,West,Office Supplies,Appliances,Appliances Product 9,1530.24,7,0.1,309.85
+CA-2024-143193,2023-06-21,2023-06-24,Customer_56,Home Office,West,Office Supplies,Envelopes,Envelopes Product 39,4736.92,4,0.15,-145.64
+CA-2024-141830,2022-08-20,2022-08-26,Customer_89,Home Office,South,Technology,Copiers,Copiers Product 21,1886.52,14,0.3,-437.9
+CA-2021-173905,2022-02-14,2022-02-19,Customer_70,Consumer,East,Technology,Phones,Phones Product 46,1056.15,13,0.1,210.58
+CA-2021-153627,2024-10-10,2024-10-14,Customer_18,Home Office,Central,Furniture,Labels,Labels Product 43,779.17,7,0.3,-184.59
+CA-2024-178372,2023-09-09,2023-09-14,Customer_52,Home Office,South,Technology,Accessories,Accessories Product 24,3511.16,13,0.2,-76.73
+CA-2021-114335,2022-05-24,2022-05-30,Customer_86,Corporate,West,Technology,Accessories,Accessories Product 37,4918.2,11,0.25,-762.89
+CA-2023-156420,2021-08-05,2021-08-06,Customer_13,Corporate,West,Technology,Copiers,Copiers Product 29,1876.86,8,0.3,-274.27
+CA-2022-145215,2021-02-20,2021-02-24,Customer_14,Corporate,South,Furniture,Bookcases,Bookcases Product 47,716.96,5,0.1,62.09
+CA-2022-168303,2023-09-17,2023-09-20,Customer_61,Consumer,South,Technology,Phones,Phones Product 21,345.2,1,0.3,-47.21
+CA-2021-144967,2024-08-20,2024-08-21,Customer_87,Consumer,West,Technology,Copiers,Copiers Product 36,809.08,9,0.15,131.51
+CA-2022-153090,2024-07-13,2024-07-15,Customer_24,Home Office,South,Office Supplies,Appliances,Appliances Product 48,3074.39,4,0.15,161.9
+CA-2024-100583,2024-12-14,2024-12-16,Customer_27,Corporate,East,Technology,Accessories,Accessories Product 35,942.93,6,0.05,153.0
+CA-2023-187910,2023-09-30,2023-10-05,Customer_82,Corporate,South,Technology,Phones,Phones Product 38,580.02,6,0.3,-123.34
+CA-2022-188288,2024-12-16,2024-12-23,Customer_39,Home Office,East,Technology,Copiers,Copiers Product 21,598.13,5,0.0,92.66
+CA-2022-166954,2023-03-07,2023-03-11,Customer_77,Consumer,South,Office Supplies,Binders,Binders Product 32,3181.15,12,0.25,13.39
+CA-2022-172733,2021-12-08,2021-12-12,Customer_37,Consumer,West,Office Supplies,Art,Art Product 29,3100.86,14,0.1,730.42
+CA-2024-117895,2022-02-04,2022-02-11,Customer_50,Home Office,South,Office Supplies,Paper,Paper Product 32,2084.0,14,0.15,45.03
+CA-2021-174107,2021-03-05,2021-03-12,Customer_98,Consumer,Central,Furniture,Labels,Labels Product 15,2692.67,3,0.3,-573.01
+CA-2024-172053,2023-11-13,2023-11-14,Customer_74,Consumer,Central,Technology,Machines,Machines Product 35,4114.83,1,0.3,-552.65
+CA-2022-155725,2021-07-29,2021-08-04,Customer_84,Consumer,Central,Furniture,Tables,Tables Product 17,1749.4,14,0.0,405.37
+CA-2021-131056,2022-03-06,2022-03-13,Customer_95,Home Office,Central,Technology,Phones,Phones Product 11,3084.59,13,0.05,829.94
+CA-2021-174720,2022-12-20,2022-12-25,Customer_36,Home Office,West,Office Supplies,Paper,Paper Product 19,1453.77,5,0.3,-284.47
+CA-2021-117771,2023-04-23,2023-04-24,Customer_36,Home Office,West,Technology,Copiers,Copiers Product 16,739.75,6,0.3,-203.97
+CA-2024-164154,2021-10-19,2021-10-24,Customer_81,Corporate,South,Office Supplies,Fasteners,Fasteners Product 5,3171.8,13,0.0,700.51
+CA-2023-191056,2023-01-26,2023-01-30,Customer_63,Corporate,East,Technology,Accessories,Accessories Product 47,4861.03,11,0.25,-319.92
+CA-2021-170048,2023-03-26,2023-03-28,Customer_55,Consumer,South,Office Supplies,Envelopes,Envelopes Product 19,1695.4,10,0.05,330.34
+CA-2024-145054,2024-10-29,2024-11-05,Customer_7,Consumer,East,Technology,Phones,Phones Product 2,629.94,14,0.05,99.14
+CA-2021-156072,2022-02-19,2022-02-25,Customer_17,Home Office,Central,Furniture,Labels,Labels Product 6,3276.39,5,0.0,693.13
+CA-2022-106787,2023-03-23,2023-03-29,Customer_40,Home Office,West,Office Supplies,Paper,Paper Product 6,3521.45,1,0.05,591.75
+CA-2022-177814,2022-04-09,2022-04-14,Customer_88,Corporate,East,Furniture,Labels,Labels Product 8,4940.89,7,0.25,-1162.83
+CA-2021-130008,2023-02-24,2023-02-25,Customer_94,Consumer,East,Office Supplies,Envelopes,Envelopes Product 20,694.28,13,0.3,-86.13
+CA-2022-184092,2024-10-18,2024-10-20,Customer_9,Home Office,East,Technology,Copiers,Copiers Product 29,1762.43,4,0.25,-89.04
+CA-2024-180750,2024-11-07,2024-11-11,Customer_28,Consumer,East,Furniture,Bookcases,Bookcases Product 38,3652.75,6,0.15,-111.95
+CA-2022-132477,2022-07-22,2022-07-28,Customer_11,Consumer,Central,Technology,Accessories,Accessories Product 43,4380.38,4,0.2,-78.5
+CA-2022-198021,2023-03-14,2023-03-17,Customer_83,Consumer,West,Office Supplies,Fasteners,Fasteners Product 8,1213.0,11,0.2,-216.76
+CA-2021-147329,2022-10-11,2022-10-13,Customer_50,Home Office,South,Office Supplies,Supplies,Supplies Product 44,872.12,8,0.3,-286.14
+CA-2021-101807,2022-06-21,2022-06-23,Customer_6,Consumer,South,Technology,Machines,Machines Product 41,3566.02,13,0.15,7.39
+CA-2024-110803,2024-08-04,2024-08-09,Customer_69,Home Office,West,Office Supplies,Appliances,Appliances Product 20,404.32,4,0.3,-122.67
+CA-2023-151213,2024-04-16,2024-04-22,Customer_98,Home Office,East,Office Supplies,Paper,Paper Product 28,3652.49,14,0.05,154.76
+CA-2021-156948,2021-08-26,2021-08-30,Customer_79,Home Office,East,Office Supplies,Paper,Paper Product 48,3293.68,3,0.0,341.88
+CA-2022-191946,2021-01-24,2021-01-26,Customer_64,Corporate,Central,Furniture,Labels,Labels Product 9,3751.38,14,0.1,637.29
+CA-2021-103847,2022-11-18,2022-11-25,Customer_55,Corporate,East,Office Supplies,Paper,Paper Product 37,3141.39,8,0.15,88.7
+CA-2021-165484,2024-03-06,2024-03-08,Customer_48,Consumer,Central,Furniture,Furnishings,Furnishings Product 44,3616.66,4,0.25,-442.51
+CA-2021-101610,2022-05-16,2022-05-17,Customer_61,Corporate,South,Furniture,Chairs,Chairs Product 3,2768.8,12,0.25,-216.77
+CA-2022-142179,2022-05-24,2022-05-28,Customer_93,Corporate,Central,Furniture,Furnishings,Furnishings Product 24,605.81,11,0.0,93.18
+CA-2021-152550,2021-05-22,2021-05-26,Customer_37,Corporate,Central,Furniture,Furnishings,Furnishings Product 30,49.77,4,0.1,5.93
+CA-2023-196937,2024-06-29,2024-07-01,Customer_60,Corporate,South,Furniture,Furnishings,Furnishings Product 49,3981.91,3,0.0,1512.01
+CA-2021-130539,2024-01-15,2024-01-18,Customer_82,Home Office,East,Office Supplies,Appliances,Appliances Product 49,3289.95,14,0.25,-186.99
+CA-2021-126895,2023-12-22,2023-12-24,Customer_54,Corporate,East,Furniture,Labels,Labels Product 6,229.06,4,0.3,-44.45
+CA-2023-160091,2021-06-23,2021-06-28,Customer_13,Home Office,West,Technology,Phones,Phones Product 5,2963.56,1,0.15,218.51
+CA-2022-131034,2022-08-21,2022-08-24,Customer_41,Corporate,Central,Office Supplies,Fasteners,Fasteners Product 18,1175.72,4,0.05,304.49
+CA-2021-120369,2021-08-05,2021-08-07,Customer_58,Corporate,Central,Office Supplies,Appliances,Appliances Product 35,1797.85,13,0.05,288.69
+CA-2024-134735,2021-09-03,2021-09-04,Customer_21,Home Office,Central,Technology,Accessories,Accessories Product 14,4181.26,6,0.05,218.95
+CA-2022-146627,2023-03-23,2023-03-28,Customer_7,Home Office,Central,Office Supplies,Art,Art Product 12,165.1,7,0.3,-35.39
+CA-2022-112415,2023-08-05,2023-08-06,Customer_18,Consumer,East,Furniture,Chairs,Chairs Product 9,998.68,7,0.1,155.68
+CA-2021-176326,2024-04-15,2024-04-18,Customer_10,Consumer,East,Furniture,Tables,Tables Product 9,468.97,14,0.3,-50.34
+CA-2021-105596,2023-08-03,2023-08-04,Customer_22,Home Office,South,Technology,Phones,Phones Product 32,157.12,11,0.15,-11.49
+CA-2022-124530,2022-07-18,2022-07-21,Customer_58,Consumer,East,Technology,Copiers,Copiers Product 42,1482.57,7,0.2,-83.45
+CA-2021-136670,2023-02-24,2023-02-26,Customer_54,Consumer,West,Technology,Accessories,Accessories Product 25,3911.76,6,0.15,150.04
+CA-2024-145093,2024-03-04,2024-03-09,Customer_42,Corporate,Central,Furniture,Bookcases,Bookcases Product 21,2989.61,1,0.3,-348.11
+CA-2021-161824,2023-12-21,2023-12-24,Customer_99,Home Office,West,Furniture,Bookcases,Bookcases Product 16,3287.75,5,0.2,147.57
+CA-2021-128758,2024-03-25,2024-04-01,Customer_50,Corporate,West,Furniture,Chairs,Chairs Product 38,1596.84,12,0.25,-267.26
+CA-2021-192202,2024-12-05,2024-12-08,Customer_73,Home Office,West,Technology,Copiers,Copiers Product 32,2715.2,3,0.15,-308.48
+CA-2021-130490,2024-05-17,2024-05-19,Customer_3,Home Office,South,Furniture,Labels,Labels Product 40,1015.31,3,0.1,167.61
+CA-2023-107806,2021-02-14,2021-02-16,Customer_76,Home Office,West,Furniture,Furnishings,Furnishings Product 24,4803.19,6,0.25,36.39
+CA-2024-176810,2021-07-26,2021-07-29,Customer_39,Corporate,West,Furniture,Tables,Tables Product 41,4803.7,11,0.1,10.86
+CA-2023-129260,2024-09-25,2024-09-30,Customer_23,Corporate,Central,Technology,Machines,Machines Product 9,896.76,1,0.25,8.62
+CA-2024-174381,2021-03-08,2021-03-10,Customer_78,Corporate,West,Technology,Accessories,Accessories Product 32,711.81,12,0.0,122.0
+CA-2023-122005,2024-07-26,2024-07-27,Customer_91,Home Office,Central,Office Supplies,Appliances,Appliances Product 17,1056.32,12,0.0,216.7
+CA-2021-194426,2021-01-03,2021-01-04,Customer_50,Corporate,South,Furniture,Tables,Tables Product 32,4410.04,6,0.2,-385.42
+CA-2024-175766,2024-08-26,2024-09-02,Customer_88,Consumer,West,Office Supplies,Appliances,Appliances Product 3,1481.59,6,0.1,348.91
+CA-2021-144801,2021-12-15,2021-12-19,Customer_21,Home Office,East,Technology,Accessories,Accessories Product 22,2974.21,10,0.15,256.83
+CA-2024-185673,2021-12-04,2021-12-09,Customer_56,Consumer,East,Furniture,Labels,Labels Product 14,4872.25,7,0.25,-529.94
+CA-2023-186585,2022-07-31,2022-08-03,Customer_31,Consumer,East,Office Supplies,Supplies,Supplies Product 36,4200.87,3,0.0,874.83
+CA-2024-111485,2022-08-27,2022-09-03,Customer_85,Home Office,South,Furniture,Bookcases,Bookcases Product 2,1042.7,11,0.1,253.5
+CA-2024-115139,2022-09-24,2022-10-01,Customer_51,Corporate,South,Technology,Machines,Machines Product 6,3212.91,7,0.05,437.94
+CA-2024-148418,2022-01-18,2022-01-22,Customer_6,Corporate,South,Office Supplies,Envelopes,Envelopes Product 15,4187.02,10,0.0,608.54
+CA-2021-111233,2024-09-30,2024-10-03,Customer_70,Corporate,West,Technology,Accessories,Accessories Product 25,4093.84,7,0.2,25.06
+CA-2024-175066,2022-04-28,2022-05-02,Customer_39,Consumer,South,Technology,Accessories,Accessories Product 33,2860.39,9,0.3,-510.74
+CA-2022-115765,2023-07-09,2023-07-11,Customer_22,Consumer,West,Furniture,Bookcases,Bookcases Product 28,401.06,11,0.15,-25.84
+CA-2022-177994,2022-06-13,2022-06-16,Customer_94,Consumer,East,Office Supplies,Supplies,Supplies Product 26,2764.75,14,0.1,292.8
+CA-2021-191804,2024-06-30,2024-07-05,Customer_67,Corporate,East,Office Supplies,Binders,Binders Product 10,2837.3,10,0.3,-171.8
+CA-2021-113845,2024-02-27,2024-03-05,Customer_13,Corporate,Central,Office Supplies,Envelopes,Envelopes Product 25,3277.39,10,0.2,-190.37
+CA-2022-136099,2023-04-06,2023-04-08,Customer_80,Home Office,South,Furniture,Tables,Tables Product 22,3455.66,1,0.25,-457.65
+CA-2023-148816,2021-02-11,2021-02-14,Customer_39,Corporate,Central,Office Supplies,Art,Art Product 45,3427.41,14,0.05,223.86
+CA-2024-142056,2022-07-06,2022-07-12,Customer_54,Home Office,East,Furniture,Tables,Tables Product 14,4568.03,7,0.25,-592.3
+CA-2023-107367,2023-11-22,2023-11-29,Customer_21,Consumer,Central,Technology,Phones,Phones Product 9,3904.78,9,0.2,-747.05
+CA-2022-126309,2021-04-29,2021-05-01,Customer_5,Corporate,East,Office Supplies,Paper,Paper Product 13,1377.15,14,0.15,36.55
+CA-2021-189282,2021-03-04,2021-03-06,Customer_48,Corporate,South,Furniture,Tables,Tables Product 38,2761.16,6,0.05,762.9
+CA-2023-198167,2024-11-11,2024-11-12,Customer_37,Consumer,South,Furniture,Chairs,Chairs Product 37,3901.35,4,0.3,-1106.4
+CA-2022-188826,2022-02-28,2022-03-03,Customer_84,Corporate,East,Technology,Accessories,Accessories Product 31,4558.46,11,0.05,936.05
+CA-2021-129329,2022-06-01,2022-06-06,Customer_40,Home Office,Central,Office Supplies,Fasteners,Fasteners Product 23,2300.4,4,0.15,-79.03
+CA-2024-176609,2021-07-29,2021-07-30,Customer_66,Home Office,Central,Technology,Machines,Machines Product 20,3425.22,8,0.0,688.08
+CA-2023-183964,2022-10-28,2022-11-04,Customer_36,Corporate,Central,Furniture,Chairs,Chairs Product 34,3829.72,1,0.3,-355.42
+CA-2024-186577,2022-10-17,2022-10-23,Customer_18,Home Office,East,Technology,Phones,Phones Product 19,1304.54,7,0.15,-11.11
+CA-2021-176418,2024-12-21,2024-12-26,Customer_25,Corporate,West,Technology,Phones,Phones Product 43,1798.9,5,0.3,-537.88
+CA-2022-138506,2021-07-19,2021-07-23,Customer_17,Home Office,Central,Technology,Copiers,Copiers Product 44,4498.96,11,0.0,749.87
+CA-2022-197545,2022-09-21,2022-09-25,Customer_43,Corporate,Central,Technology,Machines,Machines Product 30,4257.56,8,0.0,1532.37
+CA-2021-161894,2022-02-03,2022-02-08,Customer_16,Home Office,South,Technology,Machines,Machines Product 27,279.77,14,0.05,18.52
+CA-2022-144914,2023-04-19,2023-04-24,Customer_59,Consumer,Central,Technology,Copiers,Copiers Product 50,413.25,6,0.25,8.67
+CA-2023-183165,2021-04-29,2021-04-30,Customer_58,Corporate,West,Furniture,Furnishings,Furnishings Product 49,800.59,13,0.3,-92.93
+CA-2022-180541,2023-06-08,2023-06-14,Customer_55,Corporate,South,Office Supplies,Fasteners,Fasteners Product 1,198.25,4,0.25,-32.33
+CA-2021-142233,2023-12-24,2023-12-26,Customer_3,Home Office,East,Technology,Copiers,Copiers Product 15,3470.69,6,0.1,-39.29
+CA-2024-165973,2024-04-20,2024-04-23,Customer_22,Consumer,East,Office Supplies,Envelopes,Envelopes Product 30,3641.88,10,0.2,-359.27
+CA-2022-144922,2023-10-01,2023-10-04,Customer_97,Consumer,West,Office Supplies,Appliances,Appliances Product 15,1129.36,3,0.05,276.95
+CA-2022-116143,2023-01-21,2023-01-27,Customer_84,Consumer,South,Technology,Machines,Machines Product 50,2678.32,1,0.2,263.56
+CA-2021-185664,2021-02-10,2021-02-11,Customer_89,Consumer,South,Office Supplies,Fasteners,Fasteners Product 8,2740.94,8,0.25,-627.84
+CA-2021-139467,2023-05-12,2023-05-18,Customer_13,Home Office,Central,Technology,Copiers,Copiers Product 27,4154.96,2,0.2,64.94
+CA-2021-137054,2021-08-22,2021-08-29,Customer_14,Corporate,West,Technology,Copiers,Copiers Product 50,1322.34,9,0.05,175.05
+CA-2024-138712,2021-11-25,2021-11-26,Customer_71,Corporate,West,Technology,Phones,Phones Product 22,1180.18,1,0.25,-293.04
+CA-2021-175255,2024-10-02,2024-10-06,Customer_20,Consumer,East,Technology,Accessories,Accessories Product 17,3225.24,8,0.1,94.3
+CA-2021-113082,2021-12-24,2021-12-31,Customer_6,Corporate,Central,Technology,Machines,Machines Product 28,3695.32,2,0.3,-452.82
+CA-2021-101267,2021-10-11,2021-10-17,Customer_83,Consumer,Central,Office Supplies,Fasteners,Fasteners Product 40,1348.86,12,0.0,285.67
+CA-2023-123969,2021-08-22,2021-08-26,Customer_52,Corporate,Central,Office Supplies,Paper,Paper Product 31,4001.5,11,0.3,-1200.32
+CA-2022-191248,2021-05-01,2021-05-08,Customer_21,Consumer,South,Technology,Phones,Phones Product 37,3395.18,3,0.2,-292.24
+CA-2023-180131,2021-03-01,2021-03-08,Customer_88,Home Office,West,Office Supplies,Fasteners,Fasteners Product 8,4439.09,8,0.0,528.26
+CA-2023-101620,2024-12-13,2024-12-20,Customer_87,Home Office,West,Technology,Machines,Machines Product 34,2620.28,12,0.2,-449.19
+CA-2022-163167,2022-12-10,2022-12-16,Customer_87,Home Office,South,Furniture,Furnishings,Furnishings Product 40,282.28,11,0.05,49.87
+CA-2024-164990,2021-12-05,2021-12-06,Customer_97,Corporate,Central,Furniture,Labels,Labels Product 18,261.25,4,0.2,-1.83
+CA-2024-130801,2021-06-11,2021-06-15,Customer_57,Home Office,South,Furniture,Tables,Tables Product 29,1587.15,8,0.25,-125.37
+CA-2021-152879,2023-04-25,2023-04-26,Customer_72,Home Office,East,Furniture,Furnishings,Furnishings Product 40,3191.32,9,0.2,-440.23
+CA-2024-144676,2023-01-15,2023-01-22,Customer_7,Consumer,South,Office Supplies,Supplies,Supplies Product 50,3102.59,8,0.25,-241.54
+CA-2024-114945,2021-07-19,2021-07-26,Customer_85,Consumer,East,Office Supplies,Envelopes,Envelopes Product 41,4822.52,5,0.2,-209.32
+CA-2021-106000,2021-12-03,2021-12-07,Customer_18,Home Office,South,Furniture,Labels,Labels Product 40,987.65,2,0.3,-229.26
+CA-2024-124979,2022-11-24,2022-11-25,Customer_97,Corporate,East,Technology,Accessories,Accessories Product 50,4459.85,8,0.25,-437.98
+CA-2022-165382,2021-01-09,2021-01-14,Customer_95,Consumer,South,Technology,Phones,Phones Product 33,3907.6,3,0.25,-396.36
+CA-2022-113573,2023-03-05,2023-03-11,Customer_77,Home Office,Central,Technology,Phones,Phones Product 27,4897.71,12,0.3,-1349.46
+CA-2024-144939,2022-08-26,2022-08-30,Customer_18,Consumer,South,Technology,Machines,Machines Product 45,2743.55,6,0.25,-148.03
+CA-2022-126330,2022-03-06,2022-03-11,Customer_92,Corporate,Central,Technology,Copiers,Copiers Product 46,3253.93,3,0.2,-121.22
+CA-2023-193107,2021-08-25,2021-09-01,Customer_46,Home Office,South,Technology,Phones,Phones Product 44,3741.86,14,0.2,-427.4
+CA-2024-101673,2023-12-07,2023-12-08,Customer_4,Corporate,West,Furniture,Bookcases,Bookcases Product 13,1342.22,13,0.05,429.59
+CA-2023-119192,2021-05-08,2021-05-14,Customer_38,Consumer,East,Office Supplies,Art,Art Product 29,521.38,14,0.25,-27.71
+CA-2022-197309,2024-08-18,2024-08-23,Customer_50,Consumer,Central,Technology,Accessories,Accessories Product 25,1943.9,13,0.25,-352.24
+CA-2021-101699,2022-05-30,2022-06-01,Customer_80,Corporate,West,Technology,Machines,Machines Product 49,2946.04,12,0.2,-415.57
+CA-2022-138558,2023-07-09,2023-07-11,Customer_88,Consumer,West,Furniture,Furnishings,Furnishings Product 8,1892.22,7,0.1,221.35
+CA-2022-121093,2024-04-11,2024-04-18,Customer_33,Consumer,Central,Office Supplies,Paper,Paper Product 10,209.3,6,0.2,-38.67
+CA-2023-164297,2024-03-18,2024-03-23,Customer_46,Consumer,Central,Technology,Copiers,Copiers Product 12,2607.83,13,0.2,-396.88
+CA-2024-112051,2022-12-17,2022-12-19,Customer_28,Home Office,Central,Office Supplies,Envelopes,Envelopes Product 19,1100.04,13,0.2,-44.94
+CA-2021-115036,2024-10-01,2024-10-04,Customer_58,Consumer,West,Furniture,Labels,Labels Product 25,4580.5,2,0.15,-219.97
+CA-2023-103238,2023-11-25,2023-12-02,Customer_99,Corporate,South,Office Supplies,Appliances,Appliances Product 19,4492.43,4,0.1,467.97
+CA-2021-121940,2024-01-07,2024-01-12,Customer_1,Home Office,East,Furniture,Chairs,Chairs Product 44,2126.81,2,0.05,396.28
+CA-2024-184746,2021-05-28,2021-06-03,Customer_88,Consumer,East,Office Supplies,Paper,Paper Product 22,199.05,2,0.0,30.53
+CA-2023-173149,2021-05-25,2021-05-30,Customer_30,Corporate,South,Office Supplies,Fasteners,Fasteners Product 41,2028.2,6,0.0,439.82
+CA-2021-170101,2021-01-13,2021-01-19,Customer_93,Home Office,East,Technology,Accessories,Accessories Product 45,4242.77,6,0.2,-713.46
+CA-2023-179503,2021-06-27,2021-06-30,Customer_98,Corporate,South,Office Supplies,Art,Art Product 43,163.79,3,0.2,-21.95
+CA-2024-171529,2022-08-28,2022-09-03,Customer_19,Corporate,Central,Furniture,Furnishings,Furnishings Product 36,715.46,1,0.0,194.47
+CA-2024-170405,2024-01-27,2024-01-28,Customer_40,Consumer,Central,Furniture,Tables,Tables Product 42,4258.78,3,0.05,341.54
+CA-2023-125470,2021-08-23,2021-08-25,Customer_86,Home Office,East,Technology,Phones,Phones Product 42,2752.83,5,0.25,-701.4
+CA-2021-125875,2024-04-04,2024-04-08,Customer_43,Corporate,West,Technology,Copiers,Copiers Product 7,1432.83,2,0.05,172.42
+CA-2024-143036,2024-06-16,2024-06-22,Customer_40,Home Office,West,Technology,Machines,Machines Product 21,4793.71,3,0.0,929.81
+CA-2022-193349,2024-08-05,2024-08-09,Customer_36,Corporate,West,Technology,Machines,Machines Product 31,2319.61,6,0.3,-599.29
+CA-2021-123038,2024-08-15,2024-08-20,Customer_11,Corporate,West,Technology,Copiers,Copiers Product 17,3670.39,11,0.0,1168.02
+CA-2021-166476,2024-07-17,2024-07-18,Customer_75,Home Office,South,Technology,Copiers,Copiers Product 3,2762.45,9,0.2,-161.24
+CA-2022-147948,2023-03-15,2023-03-17,Customer_99,Home Office,Central,Furniture,Tables,Tables Product 33,2556.96,7,0.1,257.36
+CA-2022-180482,2024-11-02,2024-11-04,Customer_97,Home Office,West,Office Supplies,Binders,Binders Product 12,2836.12,10,0.25,-37.84
+CA-2022-196458,2023-09-18,2023-09-21,Customer_6,Consumer,South,Furniture,Bookcases,Bookcases Product 17,1853.48,1,0.25,-394.73
+CA-2023-150868,2023-08-20,2023-08-24,Customer_6,Consumer,Central,Furniture,Furnishings,Furnishings Product 41,4149.94,14,0.25,-813.41
+CA-2022-149369,2024-08-31,2024-09-04,Customer_47,Home Office,East,Technology,Machines,Machines Product 25,4863.64,4,0.2,-380.57
+CA-2023-163813,2023-09-15,2023-09-20,Customer_1,Home Office,West,Office Supplies,Binders,Binders Product 15,394.67,11,0.1,5.31
+CA-2022-120625,2023-01-12,2023-01-17,Customer_92,Consumer,West,Office Supplies,Art,Art Product 22,3604.08,8,0.25,-473.42
+CA-2022-177436,2021-11-27,2021-12-03,Customer_53,Consumer,West,Furniture,Chairs,Chairs Product 37,2965.81,3,0.25,-359.48
+CA-2022-107328,2021-12-07,2021-12-10,Customer_24,Home Office,South,Technology,Accessories,Accessories Product 47,3642.59,14,0.1,853.01
+CA-2022-158877,2024-05-27,2024-05-31,Customer_62,Consumer,West,Office Supplies,Supplies,Supplies Product 10,3975.13,14,0.3,-1174.39
+CA-2023-121983,2024-11-05,2024-11-08,Customer_59,Home Office,East,Furniture,Tables,Tables Product 25,669.74,1,0.05,121.77
+CA-2024-119603,2024-05-25,2024-05-26,Customer_23,Corporate,East,Technology,Accessories,Accessories Product 6,2416.38,3,0.2,-92.34
+CA-2021-188940,2024-08-22,2024-08-26,Customer_67,Corporate,Central,Furniture,Furnishings,Furnishings Product 28,1155.14,13,0.15,129.22
+CA-2024-145943,2024-04-21,2024-04-28,Customer_95,Home Office,East,Office Supplies,Binders,Binders Product 17,2390.93,4,0.3,-776.7
+CA-2024-133791,2022-01-23,2022-01-24,Customer_91,Home Office,East,Technology,Accessories,Accessories Product 34,45.9,11,0.05,10.62
+CA-2023-153588,2023-01-12,2023-01-13,Customer_20,Corporate,Central,Office Supplies,Art,Art Product 35,2123.57,6,0.2,-249.16
+CA-2024-198955,2022-02-22,2022-02-26,Customer_71,Home Office,South,Furniture,Labels,Labels Product 36,2779.01,5,0.1,342.64
+CA-2024-196440,2021-10-10,2021-10-17,Customer_85,Consumer,West,Office Supplies,Art,Art Product 45,4746.73,2,0.05,842.56
+CA-2023-172165,2024-06-11,2024-06-17,Customer_88,Home Office,East,Furniture,Tables,Tables Product 41,36.4,2,0.3,-11.15
+CA-2024-111552,2021-05-12,2021-05-15,Customer_29,Corporate,East,Technology,Accessories,Accessories Product 47,1927.79,7,0.2,-6.07
+CA-2023-193271,2024-05-08,2024-05-09,Customer_100,Consumer,South,Office Supplies,Appliances,Appliances Product 13,4254.33,13,0.2,-485.84
+CA-2021-178579,2023-11-12,2023-11-17,Customer_90,Consumer,West,Technology,Accessories,Accessories Product 24,1203.89,1,0.05,61.46
+CA-2023-152354,2022-12-25,2022-12-31,Customer_51,Corporate,West,Technology,Accessories,Accessories Product 48,3521.07,2,0.2,-403.7
+CA-2023-145544,2022-07-21,2022-07-23,Customer_78,Consumer,South,Office Supplies,Supplies,Supplies Product 1,1312.93,7,0.2,-220.65
+CA-2021-165951,2022-08-26,2022-08-29,Customer_15,Home Office,Central,Technology,Machines,Machines Product 45,2219.42,7,0.2,-121.87
+CA-2022-199283,2022-11-27,2022-12-04,Customer_59,Home Office,South,Technology,Accessories,Accessories Product 31,590.18,2,0.15,38.42
+CA-2022-188724,2024-12-07,2024-12-09,Customer_41,Corporate,Central,Technology,Accessories,Accessories Product 45,4162.56,4,0.1,-91.98
+CA-2023-109965,2024-02-10,2024-02-12,Customer_61,Corporate,Central,Furniture,Furnishings,Furnishings Product 18,922.09,12,0.25,3.76
+CA-2022-165404,2022-02-13,2022-02-15,Customer_95,Consumer,Central,Furniture,Chairs,Chairs Product 13,4176.35,14,0.2,-389.2
+CA-2021-115712,2021-06-10,2021-06-16,Customer_85,Corporate,East,Technology,Accessories,Accessories Product 31,1862.27,6,0.15,268.98
+CA-2023-164330,2022-01-10,2022-01-17,Customer_66,Corporate,South,Furniture,Furnishings,Furnishings Product 9,280.2,13,0.15,5.18
+CA-2021-165860,2022-12-13,2022-12-17,Customer_88,Consumer,South,Furniture,Furnishings,Furnishings Product 30,1585.1,1,0.0,479.07
+CA-2024-176153,2021-07-26,2021-07-29,Customer_47,Home Office,Central,Furniture,Furnishings,Furnishings Product 17,1193.32,8,0.2,-115.84
+CA-2022-165374,2023-05-19,2023-05-21,Customer_54,Home Office,Central,Office Supplies,Art,Art Product 26,1405.35,3,0.2,-225.78
+CA-2022-113090,2022-07-07,2022-07-14,Customer_31,Home Office,South,Office Supplies,Binders,Binders Product 10,4002.19,12,0.05,667.95
+CA-2021-123148,2023-05-14,2023-05-18,Customer_18,Home Office,Central,Office Supplies,Envelopes,Envelopes Product 17,2815.07,10,0.0,617.97
+CA-2022-107869,2022-03-18,2022-03-25,Customer_33,Corporate,East,Office Supplies,Paper,Paper Product 22,1306.25,6,0.2,-42.78
+CA-2023-145107,2021-02-10,2021-02-14,Customer_16,Corporate,West,Technology,Copiers,Copiers Product 50,1430.2,6,0.25,-174.29
+CA-2024-110277,2023-02-20,2023-02-25,Customer_37,Corporate,West,Furniture,Labels,Labels Product 27,3160.05,10,0.15,409.76
+CA-2021-110369,2021-11-28,2021-12-01,Customer_30,Corporate,Central,Technology,Machines,Machines Product 46,1344.69,11,0.15,-58.66
+CA-2024-147600,2024-04-17,2024-04-22,Customer_58,Corporate,West,Furniture,Bookcases,Bookcases Product 9,3641.58,11,0.1,845.32
+CA-2021-127600,2021-12-08,2021-12-12,Customer_14,Consumer,East,Office Supplies,Supplies,Supplies Product 4,141.56,7,0.2,4.18
+CA-2021-113622,2022-06-22,2022-06-27,Customer_20,Consumer,South,Office Supplies,Binders,Binders Product 16,3690.59,8,0.25,-874.95
+CA-2022-103744,2021-03-13,2021-03-19,Customer_46,Corporate,South,Office Supplies,Art,Art Product 35,4674.94,9,0.15,-394.87
+CA-2022-177441,2024-05-08,2024-05-12,Customer_81,Home Office,South,Technology,Machines,Machines Product 23,2413.44,4,0.3,-779.86
+CA-2023-147943,2023-04-25,2023-04-28,Customer_20,Corporate,East,Furniture,Furnishings,Furnishings Product 49,4241.25,6,0.1,384.93
+CA-2021-190147,2023-10-05,2023-10-12,Customer_62,Corporate,East,Office Supplies,Art,Art Product 19,2989.05,13,0.0,790.5
+CA-2022-153967,2024-02-23,2024-02-27,Customer_51,Consumer,West,Technology,Phones,Phones Product 25,1110.76,2,0.15,69.53
+CA-2023-137313,2024-08-21,2024-08-27,Customer_69,Corporate,South,Furniture,Bookcases,Bookcases Product 12,691.75,2,0.25,-95.74
+CA-2024-135669,2024-12-05,2024-12-10,Customer_63,Consumer,Central,Furniture,Chairs,Chairs Product 4,4848.88,1,0.05,1535.64
+CA-2023-135283,2021-09-14,2021-09-20,Customer_57,Home Office,East,Furniture,Bookcases,Bookcases Product 10,83.48,4,0.1,6.35
+CA-2024-148679,2023-08-08,2023-08-14,Customer_5,Corporate,East,Furniture,Bookcases,Bookcases Product 18,3880.51,2,0.2,-228.78
+CA-2022-132778,2023-02-21,2023-02-28,Customer_2,Consumer,West,Office Supplies,Art,Art Product 29,1243.34,1,0.05,202.98
+CA-2021-168306,2024-09-25,2024-09-27,Customer_61,Corporate,Central,Office Supplies,Binders,Binders Product 41,3643.9,12,0.2,-159.32
+CA-2023-163075,2024-07-31,2024-08-03,Customer_26,Corporate,East,Technology,Copiers,Copiers Product 8,1187.47,7,0.1,-54.01
+CA-2023-176637,2021-09-03,2021-09-07,Customer_32,Consumer,East,Technology,Phones,Phones Product 45,2985.1,6,0.3,-964.65
+CA-2022-165525,2021-07-07,2021-07-13,Customer_80,Corporate,East,Furniture,Labels,Labels Product 42,778.05,9,0.3,-247.25
+CA-2024-130497,2022-10-11,2022-10-16,Customer_83,Corporate,South,Technology,Copiers,Copiers Product 2,3449.36,6,0.25,-809.15
+CA-2021-163609,2024-12-18,2024-12-22,Customer_72,Corporate,South,Furniture,Furnishings,Furnishings Product 12,2722.67,6,0.25,-366.15
+CA-2022-109027,2023-12-24,2023-12-26,Customer_58,Corporate,Central,Technology,Machines,Machines Product 30,13.59,11,0.2,-1.17
+CA-2022-102453,2024-06-23,2024-06-30,Customer_47,Home Office,West,Office Supplies,Paper,Paper Product 5,3294.86,9,0.3,-770.18
+CA-2024-172281,2021-11-12,2021-11-17,Customer_37,Corporate,South,Technology,Machines,Machines Product 8,490.32,11,0.0,55.47
+CA-2022-123414,2021-03-06,2021-03-08,Customer_14,Corporate,West,Furniture,Bookcases,Bookcases Product 37,3212.34,7,0.25,-411.27
+CA-2023-106433,2023-01-21,2023-01-23,Customer_78,Home Office,East,Furniture,Chairs,Chairs Product 42,2462.11,14,0.0,591.93
+CA-2021-147307,2024-02-17,2024-02-23,Customer_54,Corporate,East,Technology,Machines,Machines Product 34,212.86,2,0.3,-55.09
+CA-2022-168089,2021-07-18,2021-07-19,Customer_93,Consumer,South,Furniture,Chairs,Chairs Product 34,3287.81,10,0.25,30.42
+CA-2024-197793,2021-08-05,2021-08-12,Customer_82,Home Office,Central,Technology,Phones,Phones Product 45,3329.56,2,0.05,874.8
+CA-2024-166151,2022-11-23,2022-11-29,Customer_21,Home Office,South,Office Supplies,Envelopes,Envelopes Product 36,4957.4,6,0.3,-1182.26
+CA-2024-195140,2022-10-25,2022-10-30,Customer_31,Home Office,West,Office Supplies,Art,Art Product 36,4631.47,5,0.1,1104.58
+CA-2024-152047,2021-01-01,2021-01-07,Customer_5,Corporate,East,Technology,Copiers,Copiers Product 20,42.78,4,0.05,12.05
+CA-2021-190402,2022-07-20,2022-07-25,Customer_66,Home Office,West,Furniture,Bookcases,Bookcases Product 30,1784.72,3,0.1,107.31
+CA-2022-130539,2022-06-09,2022-06-16,Customer_39,Consumer,South,Technology,Copiers,Copiers Product 47,395.24,6,0.3,-81.12
+CA-2024-190386,2024-12-10,2024-12-15,Customer_13,Home Office,Central,Furniture,Furnishings,Furnishings Product 25,401.6,1,0.3,-100.27
+CA-2024-154594,2021-09-04,2021-09-11,Customer_99,Consumer,East,Technology,Phones,Phones Product 4,1530.87,1,0.1,171.43
+CA-2022-142838,2023-10-26,2023-11-01,Customer_29,Consumer,East,Technology,Phones,Phones Product 29,3766.67,10,0.2,-651.54
+CA-2024-137982,2023-03-19,2023-03-21,Customer_17,Corporate,East,Office Supplies,Supplies,Supplies Product 48,256.06,7,0.1,-6.27
+CA-2024-191471,2021-09-25,2021-10-02,Customer_18,Corporate,West,Office Supplies,Fasteners,Fasteners Product 42,2860.94,9,0.2,283.59
+CA-2022-131760,2021-05-27,2021-05-30,Customer_100,Corporate,Central,Technology,Accessories,Accessories Product 8,3362.02,7,0.1,183.2
+CA-2023-145157,2024-05-01,2024-05-07,Customer_4,Corporate,West,Office Supplies,Supplies,Supplies Product 29,3119.68,8,0.0,1176.94
+CA-2022-126173,2024-11-04,2024-11-07,Customer_20,Home Office,East,Furniture,Bookcases,Bookcases Product 16,4745.22,3,0.3,-475.79
+CA-2023-101800,2022-12-05,2022-12-11,Customer_15,Corporate,South,Office Supplies,Appliances,Appliances Product 22,1052.96,9,0.05,90.7
+CA-2023-171932,2023-09-17,2023-09-22,Customer_94,Consumer,East,Office Supplies,Supplies,Supplies Product 43,2638.73,5,0.05,113.55
+CA-2022-191295,2024-06-19,2024-06-22,Customer_7,Corporate,East,Furniture,Tables,Tables Product 43,1363.84,14,0.25,-227.67
+CA-2021-102500,2022-08-23,2022-08-30,Customer_84,Corporate,West,Office Supplies,Supplies,Supplies Product 46,507.02,6,0.15,68.46
+CA-2021-124434,2022-02-12,2022-02-17,Customer_59,Home Office,East,Furniture,Chairs,Chairs Product 34,1531.59,8,0.15,150.58
+CA-2021-145453,2024-11-02,2024-11-05,Customer_46,Home Office,Central,Furniture,Furnishings,Furnishings Product 18,4061.35,11,0.1,867.52
+CA-2021-172737,2022-07-28,2022-07-30,Customer_20,Corporate,South,Technology,Copiers,Copiers Product 6,3652.15,9,0.25,-333.32
+CA-2022-154700,2022-05-08,2022-05-13,Customer_20,Corporate,Central,Technology,Machines,Machines Product 29,2715.75,4,0.25,-633.93
+CA-2022-118102,2022-09-25,2022-10-01,Customer_91,Home Office,West,Office Supplies,Art,Art Product 10,3284.6,10,0.05,394.97
+CA-2021-124134,2022-10-13,2022-10-20,Customer_19,Home Office,East,Office Supplies,Fasteners,Fasteners Product 27,1523.71,12,0.3,-124.58
+CA-2023-119917,2022-01-20,2022-01-21,Customer_17,Consumer,East,Technology,Machines,Machines Product 39,2839.55,4,0.2,-370.12
+CA-2021-147089,2021-06-12,2021-06-18,Customer_100,Corporate,West,Technology,Phones,Phones Product 46,3251.35,3,0.3,-760.04
+CA-2024-118024,2021-12-02,2021-12-04,Customer_29,Consumer,South,Furniture,Labels,Labels Product 27,1120.55,11,0.05,282.75
+CA-2021-123209,2023-06-19,2023-06-26,Customer_79,Corporate,Central,Office Supplies,Binders,Binders Product 28,2030.29,1,0.2,41.82
+CA-2024-194398,2022-10-03,2022-10-07,Customer_79,Home Office,East,Technology,Accessories,Accessories Product 29,2289.93,1,0.05,413.59
+CA-2024-196360,2021-03-22,2021-03-27,Customer_50,Home Office,East,Furniture,Labels,Labels Product 29,1996.22,5,0.3,-203.04
+CA-2024-121821,2023-05-16,2023-05-19,Customer_79,Consumer,West,Office Supplies,Art,Art Product 42,2263.97,12,0.2,-375.93
+CA-2022-151520,2023-04-27,2023-04-30,Customer_58,Consumer,West,Office Supplies,Supplies,Supplies Product 46,4480.02,8,0.0,784.11
+CA-2022-194158,2021-09-11,2021-09-12,Customer_15,Home Office,South,Technology,Machines,Machines Product 6,2623.85,7,0.25,-98.87
+CA-2022-149634,2024-02-02,2024-02-06,Customer_6,Consumer,Central,Technology,Copiers,Copiers Product 11,4345.4,3,0.3,-592.65
+CA-2024-140378,2022-09-26,2022-10-02,Customer_99,Corporate,Central,Technology,Copiers,Copiers Product 8,4493.72,4,0.0,1288.66
+CA-2023-101600,2023-07-29,2023-08-02,Customer_64,Home Office,East,Technology,Phones,Phones Product 16,1092.2,11,0.15,12.15
+CA-2024-110407,2024-05-16,2024-05-21,Customer_1,Consumer,Central,Technology,Copiers,Copiers Product 4,932.35,1,0.25,-158.77
+CA-2022-104250,2024-09-28,2024-10-03,Customer_78,Corporate,Central,Furniture,Bookcases,Bookcases Product 7,2090.62,3,0.05,473.79
+CA-2022-159682,2024-03-31,2024-04-03,Customer_5,Consumer,Central,Office Supplies,Envelopes,Envelopes Product 25,4103.12,13,0.15,525.17
+CA-2021-138382,2023-08-23,2023-08-25,Customer_16,Home Office,Central,Office Supplies,Supplies,Supplies Product 27,2627.98,12,0.05,548.24
+CA-2021-174890,2024-07-12,2024-07-17,Customer_12,Corporate,Central,Office Supplies,Supplies,Supplies Product 21,1305.7,10,0.2,-122.53
+CA-2022-180516,2024-02-27,2024-03-02,Customer_67,Home Office,South,Office Supplies,Art,Art Product 12,4419.48,4,0.25,-830.22
+CA-2022-100207,2021-08-31,2021-09-01,Customer_60,Home Office,East,Technology,Copiers,Copiers Product 40,4994.95,7,0.0,999.68
+CA-2022-101480,2024-08-04,2024-08-06,Customer_89,Corporate,Central,Furniture,Labels,Labels Product 20,2538.38,6,0.3,-883.76
+CA-2023-144742,2023-03-23,2023-03-29,Customer_73,Home Office,East,Furniture,Chairs,Chairs Product 22,4170.79,11,0.15,624.99
+CA-2021-184626,2021-10-06,2021-10-10,Customer_20,Home Office,South,Technology,Machines,Machines Product 30,3922.11,7,0.25,-1012.66
+CA-2023-174048,2024-10-20,2024-10-23,Customer_72,Home Office,East,Furniture,Furnishings,Furnishings Product 44,1665.28,13,0.1,-50.19
+CA-2022-136760,2021-03-05,2021-03-08,Customer_49,Home Office,West,Technology,Phones,Phones Product 12,2980.01,14,0.3,-371.12
+CA-2023-193040,2021-03-06,2021-03-09,Customer_53,Consumer,South,Furniture,Labels,Labels Product 29,4148.99,5,0.05,757.32
+CA-2022-114710,2023-02-06,2023-02-13,Customer_5,Consumer,East,Office Supplies,Supplies,Supplies Product 2,3997.14,9,0.05,328.02
+CA-2024-196002,2023-12-09,2023-12-12,Customer_100,Corporate,West,Furniture,Furnishings,Furnishings Product 44,4963.67,4,0.25,-1310.58
+CA-2024-193543,2023-12-06,2023-12-07,Customer_1,Corporate,East,Technology,Accessories,Accessories Product 22,2339.71,1,0.0,599.37
+CA-2023-102946,2024-03-28,2024-04-04,Customer_40,Home Office,West,Office Supplies,Binders,Binders Product 13,1439.97,9,0.1,261.84
+CA-2021-135737,2021-11-02,2021-11-04,Customer_36,Consumer,East,Technology,Accessories,Accessories Product 14,2717.22,9,0.1,85.09
+CA-2023-175246,2022-05-17,2022-05-19,Customer_10,Corporate,Central,Technology,Phones,Phones Product 4,659.07,8,0.25,-171.27
+CA-2024-107051,2021-06-26,2021-06-30,Customer_51,Consumer,South,Technology,Machines,Machines Product 20,1668.34,4,0.25,-79.21
+CA-2021-199056,2023-08-12,2023-08-17,Customer_17,Consumer,South,Furniture,Tables,Tables Product 20,3425.55,12,0.3,-720.67
+CA-2022-129333,2021-10-22,2021-10-29,Customer_79,Corporate,Central,Office Supplies,Binders,Binders Product 45,4587.15,6,0.3,-420.93
+CA-2023-159412,2023-09-26,2023-09-27,Customer_9,Corporate,East,Office Supplies,Fasteners,Fasteners Product 30,4230.37,5,0.3,-1038.2
+CA-2022-166577,2021-07-30,2021-08-03,Customer_92,Consumer,Central,Technology,Accessories,Accessories Product 20,2668.4,7,0.2,-202.71
+CA-2022-171820,2021-11-22,2021-11-26,Customer_50,Consumer,Central,Furniture,Furnishings,Furnishings Product 28,3923.73,7,0.2,142.03
+CA-2022-122686,2024-09-19,2024-09-25,Customer_10,Home Office,South,Furniture,Furnishings,Furnishings Product 39,2319.91,9,0.0,804.1
+CA-2022-140374,2023-04-12,2023-04-13,Customer_77,Consumer,South,Office Supplies,Fasteners,Fasteners Product 42,3304.22,2,0.05,892.5
+CA-2021-199231,2021-10-28,2021-11-03,Customer_20,Corporate,Central,Office Supplies,Supplies,Supplies Product 37,2241.33,4,0.25,-26.39
+CA-2023-174747,2024-10-23,2024-10-26,Customer_56,Home Office,Central,Furniture,Furnishings,Furnishings Product 1,3061.34,9,0.15,395.8
+CA-2023-108180,2023-01-27,2023-02-01,Customer_7,Consumer,Central,Furniture,Labels,Labels Product 2,1183.85,12,0.2,-96.74
+CA-2023-193293,2023-02-23,2023-02-27,Customer_49,Corporate,West,Technology,Copiers,Copiers Product 31,703.95,9,0.15,90.1
+CA-2023-154687,2021-11-12,2021-11-15,Customer_86,Consumer,West,Furniture,Bookcases,Bookcases Product 42,88.38,12,0.15,6.4
+CA-2022-111097,2021-10-09,2021-10-15,Customer_54,Corporate,South,Technology,Copiers,Copiers Product 30,2551.98,9,0.3,-548.64
+CA-2023-129588,2022-01-16,2022-01-20,Customer_78,Consumer,South,Technology,Copiers,Copiers Product 46,2513.63,7,0.2,-68.11
+CA-2021-104963,2024-03-09,2024-03-13,Customer_91,Corporate,East,Technology,Phones,Phones Product 45,409.51,12,0.25,-47.94
+CA-2023-160940,2023-11-25,2023-11-26,Customer_67,Home Office,East,Furniture,Tables,Tables Product 41,3711.01,11,0.0,1132.68
+CA-2023-180352,2021-04-19,2021-04-22,Customer_69,Consumer,South,Office Supplies,Supplies,Supplies Product 31,2874.09,6,0.15,-54.97
+CA-2023-137907,2021-12-10,2021-12-11,Customer_89,Home Office,Central,Technology,Machines,Machines Product 4,3150.21,10,0.05,620.14
+CA-2023-196649,2024-07-02,2024-07-03,Customer_37,Corporate,East,Furniture,Furnishings,Furnishings Product 5,4258.71,5,0.1,-43.6
+CA-2023-136073,2022-06-11,2022-06-12,Customer_95,Consumer,West,Technology,Copiers,Copiers Product 43,2238.8,13,0.05,231.44
+CA-2022-163559,2022-01-06,2022-01-13,Customer_68,Consumer,Central,Furniture,Chairs,Chairs Product 39,4670.37,3,0.3,-939.75
+CA-2024-150222,2022-05-03,2022-05-09,Customer_57,Home Office,West,Furniture,Furnishings,Furnishings Product 47,4210.75,1,0.25,-823.97
+CA-2021-106884,2021-12-10,2021-12-14,Customer_52,Corporate,Central,Office Supplies,Paper,Paper Product 49,4613.07,4,0.15,369.29
+CA-2024-162205,2022-06-22,2022-06-24,Customer_68,Corporate,East,Office Supplies,Art,Art Product 29,1916.2,6,0.2,9.32
+CA-2021-112761,2023-12-25,2023-12-31,Customer_46,Corporate,Central,Office Supplies,Envelopes,Envelopes Product 18,4013.56,5,0.25,-400.34
+CA-2024-188511,2022-05-11,2022-05-17,Customer_87,Home Office,West,Technology,Machines,Machines Product 44,3454.49,3,0.1,394.79
+CA-2021-108906,2021-01-25,2021-01-29,Customer_13,Home Office,East,Technology,Phones,Phones Product 23,1104.89,5,0.1,8.75
+CA-2021-181185,2021-07-08,2021-07-09,Customer_77,Home Office,West,Technology,Accessories,Accessories Product 46,4789.4,2,0.3,-807.47
+CA-2024-186034,2024-08-19,2024-08-24,Customer_24,Consumer,West,Office Supplies,Envelopes,Envelopes Product 30,3305.78,2,0.25,-459.39
+CA-2023-155965,2024-11-18,2024-11-24,Customer_99,Corporate,Central,Furniture,Bookcases,Bookcases Product 18,3887.76,7,0.15,-97.99
+CA-2021-133847,2022-06-27,2022-06-29,Customer_57,Consumer,South,Furniture,Furnishings,Furnishings Product 26,900.43,8,0.0,128.91
+CA-2024-128624,2024-06-11,2024-06-17,Customer_14,Corporate,Central,Furniture,Bookcases,Bookcases Product 5,361.36,12,0.1,66.19
+CA-2021-165234,2021-11-01,2021-11-07,Customer_82,Consumer,East,Technology,Phones,Phones Product 18,766.52,6,0.15,36.33
+CA-2024-162670,2023-06-13,2023-06-17,Customer_94,Consumer,West,Furniture,Tables,Tables Product 45,4091.7,8,0.0,1105.47
+CA-2023-143704,2024-10-28,2024-10-31,Customer_52,Consumer,East,Office Supplies,Supplies,Supplies Product 22,411.48,8,0.3,-49.4
+CA-2022-123149,2024-02-10,2024-02-11,Customer_50,Home Office,West,Office Supplies,Paper,Paper Product 25,4483.34,11,0.25,-749.71
+CA-2021-182941,2023-06-16,2023-06-22,Customer_25,Consumer,East,Furniture,Bookcases,Bookcases Product 47,4981.95,4,0.15,-41.7
+CA-2023-165494,2023-12-30,2024-01-06,Customer_58,Consumer,East,Office Supplies,Appliances,Appliances Product 22,3941.01,1,0.15,-352.89
+CA-2024-188877,2024-01-04,2024-01-06,Customer_95,Home Office,West,Furniture,Bookcases,Bookcases Product 48,716.54,11,0.0,172.95
+CA-2021-131808,2024-12-07,2024-12-13,Customer_17,Consumer,West,Technology,Accessories,Accessories Product 20,4105.49,2,0.15,239.63
+CA-2021-113937,2021-08-22,2021-08-26,Customer_77,Home Office,West,Furniture,Chairs,Chairs Product 28,1693.34,14,0.25,-121.04
+CA-2023-115833,2024-11-02,2024-11-07,Customer_70,Consumer,Central,Furniture,Bookcases,Bookcases Product 38,875.5,2,0.0,159.49
+CA-2024-122026,2024-11-27,2024-11-30,Customer_71,Consumer,South,Furniture,Furnishings,Furnishings Product 3,675.52,13,0.3,-108.31
+CA-2024-120677,2021-02-02,2021-02-06,Customer_11,Consumer,East,Furniture,Bookcases,Bookcases Product 46,3262.26,5,0.15,270.93
+CA-2024-190748,2021-09-17,2021-09-19,Customer_19,Home Office,Central,Technology,Phones,Phones Product 27,1203.88,3,0.2,9.03
+CA-2022-194004,2023-10-21,2023-10-26,Customer_12,Home Office,Central,Office Supplies,Fasteners,Fasteners Product 1,2792.97,4,0.0,1105.96
+CA-2021-181123,2023-01-12,2023-01-19,Customer_98,Home Office,West,Office Supplies,Art,Art Product 41,3300.04,5,0.0,521.79
+CA-2022-189816,2023-08-30,2023-09-03,Customer_23,Consumer,East,Furniture,Labels,Labels Product 19,1055.85,5,0.1,142.59
+CA-2024-105677,2021-08-02,2021-08-08,Customer_7,Home Office,West,Furniture,Bookcases,Bookcases Product 32,2579.37,2,0.05,622.71
+CA-2023-154927,2022-02-12,2022-02-18,Customer_87,Corporate,West,Furniture,Labels,Labels Product 15,499.34,12,0.15,67.89
+CA-2024-128922,2021-05-31,2021-06-04,Customer_75,Corporate,East,Office Supplies,Binders,Binders Product 14,4640.16,8,0.05,655.19
+CA-2022-159996,2022-02-02,2022-02-08,Customer_46,Corporate,West,Office Supplies,Binders,Binders Product 3,3464.13,1,0.1,-31.35
+CA-2024-160106,2023-05-07,2023-05-09,Customer_98,Corporate,West,Office Supplies,Supplies,Supplies Product 11,3949.84,11,0.2,283.1
+CA-2022-111334,2023-04-24,2023-05-01,Customer_67,Corporate,West,Technology,Phones,Phones Product 30,1403.06,12,0.15,134.49
+CA-2022-132483,2022-11-02,2022-11-06,Customer_75,Consumer,West,Technology,Accessories,Accessories Product 27,4901.12,1,0.15,465.82
+CA-2021-155797,2023-12-24,2023-12-28,Customer_62,Home Office,East,Office Supplies,Fasteners,Fasteners Product 16,424.63,13,0.0,130.76
+CA-2024-128574,2021-09-29,2021-10-02,Customer_38,Consumer,East,Furniture,Tables,Tables Product 43,1531.13,12,0.15,202.69
+CA-2021-159616,2023-08-08,2023-08-15,Customer_18,Home Office,South,Furniture,Labels,Labels Product 41,2326.84,11,0.0,833.28
+CA-2021-150446,2024-11-15,2024-11-18,Customer_68,Consumer,Central,Office Supplies,Art,Art Product 18,3493.29,10,0.2,-95.83
+CA-2022-189740,2021-06-15,2021-06-20,Customer_43,Home Office,East,Technology,Machines,Machines Product 4,563.72,6,0.15,34.24
+CA-2023-148029,2021-12-25,2021-12-31,Customer_72,Home Office,East,Technology,Copiers,Copiers Product 9,4906.45,4,0.2,-814.14
+CA-2024-196649,2024-04-03,2024-04-10,Customer_90,Consumer,West,Office Supplies,Envelopes,Envelopes Product 18,2522.79,7,0.1,-84.92
+CA-2023-145249,2023-07-16,2023-07-20,Customer_65,Home Office,East,Office Supplies,Paper,Paper Product 35,3394.76,9,0.1,290.57
+CA-2023-188251,2024-11-20,2024-11-27,Customer_9,Consumer,South,Furniture,Bookcases,Bookcases Product 26,4490.75,5,0.0,596.41
+CA-2023-114683,2024-11-28,2024-11-30,Customer_64,Consumer,West,Technology,Accessories,Accessories Product 19,2088.52,11,0.2,166.07
+CA-2024-145442,2023-05-11,2023-05-15,Customer_95,Home Office,East,Office Supplies,Binders,Binders Product 5,119.96,13,0.05,33.05
+CA-2023-153961,2024-03-31,2024-04-03,Customer_84,Home Office,Central,Office Supplies,Supplies,Supplies Product 43,3487.35,14,0.2,-231.64
+CA-2023-174350,2021-09-28,2021-10-05,Customer_40,Consumer,Central,Furniture,Tables,Tables Product 24,4853.91,13,0.3,-1629.96
+CA-2023-137274,2023-07-23,2023-07-25,Customer_80,Consumer,Central,Furniture,Chairs,Chairs Product 46,3467.37,11,0.3,-1053.92
+CA-2022-115324,2021-03-26,2021-03-29,Customer_74,Consumer,South,Office Supplies,Envelopes,Envelopes Product 12,1033.73,12,0.0,309.77
+CA-2023-119391,2023-02-03,2023-02-07,Customer_70,Consumer,Central,Furniture,Bookcases,Bookcases Product 26,4656.03,13,0.05,1440.28
+CA-2023-120454,2021-01-09,2021-01-15,Customer_70,Home Office,Central,Technology,Machines,Machines Product 31,4480.93,13,0.2,0.3
+CA-2024-144392,2024-11-12,2024-11-13,Customer_94,Corporate,East,Furniture,Furnishings,Furnishings Product 8,1547.33,7,0.2,80.87
+CA-2024-146844,2021-07-09,2021-07-12,Customer_8,Home Office,West,Technology,Copiers,Copiers Product 50,1396.86,1,0.0,365.31
+CA-2024-188744,2024-10-07,2024-10-08,Customer_66,Corporate,West,Office Supplies,Envelopes,Envelopes Product 39,3029.34,1,0.25,-504.93
+CA-2022-193842,2023-05-26,2023-05-29,Customer_50,Corporate,East,Office Supplies,Envelopes,Envelopes Product 23,1547.35,8,0.3,-281.14
+CA-2022-195401,2023-06-29,2023-07-05,Customer_54,Corporate,Central,Furniture,Tables,Tables Product 47,4483.18,3,0.3,-779.38
+CA-2021-118827,2022-03-02,2022-03-05,Customer_61,Home Office,Central,Furniture,Furnishings,Furnishings Product 49,1885.1,1,0.15,125.63
+CA-2023-154331,2021-12-25,2021-12-30,Customer_60,Home Office,West,Furniture,Chairs,Chairs Product 25,1454.42,8,0.0,504.45
+CA-2023-176704,2022-09-15,2022-09-19,Customer_72,Home Office,South,Furniture,Bookcases,Bookcases Product 1,778.58,5,0.25,-19.25
+CA-2024-116276,2024-09-01,2024-09-07,Customer_37,Corporate,West,Office Supplies,Paper,Paper Product 42,1231.3,2,0.3,-328.55
+CA-2021-178497,2023-01-11,2023-01-16,Customer_62,Home Office,South,Office Supplies,Paper,Paper Product 44,2385.44,12,0.3,-749.33
+CA-2021-134018,2021-11-30,2021-12-05,Customer_8,Consumer,Central,Office Supplies,Paper,Paper Product 9,1793.35,1,0.1,104.64
+CA-2023-106385,2022-08-17,2022-08-20,Customer_68,Home Office,East,Technology,Copiers,Copiers Product 50,3143.87,13,0.0,879.12
+CA-2022-171265,2022-10-23,2022-10-30,Customer_41,Home Office,Central,Office Supplies,Paper,Paper Product 45,3444.85,2,0.2,-89.52
+CA-2022-101690,2021-10-08,2021-10-13,Customer_37,Corporate,South,Office Supplies,Envelopes,Envelopes Product 11,521.07,3,0.2,-69.65
+CA-2022-173224,2024-06-10,2024-06-16,Customer_68,Home Office,East,Office Supplies,Fasteners,Fasteners Product 5,591.66,3,0.0,144.28
+CA-2023-190577,2023-01-13,2023-01-15,Customer_57,Home Office,Central,Furniture,Labels,Labels Product 2,3724.86,2,0.05,236.95
+CA-2022-190183,2022-04-10,2022-04-13,Customer_17,Consumer,West,Furniture,Tables,Tables Product 45,3817.49,2,0.0,403.29
+CA-2024-199265,2023-06-03,2023-06-04,Customer_26,Consumer,East,Technology,Accessories,Accessories Product 31,603.42,5,0.0,72.33
+CA-2021-198900,2021-07-17,2021-07-24,Customer_16,Home Office,West,Technology,Copiers,Copiers Product 12,3356.3,1,0.0,482.19
+CA-2023-175989,2022-12-14,2022-12-17,Customer_21,Home Office,West,Technology,Accessories,Accessories Product 7,4099.74,13,0.0,1060.4
+CA-2022-136943,2021-12-18,2021-12-25,Customer_69,Consumer,East,Furniture,Furnishings,Furnishings Product 46,2378.83,12,0.2,-343.65
+CA-2021-123704,2022-12-28,2023-01-01,Customer_55,Consumer,West,Office Supplies,Appliances,Appliances Product 49,4923.22,2,0.15,-452.47
+CA-2022-164987,2023-01-10,2023-01-16,Customer_37,Home Office,East,Furniture,Labels,Labels Product 32,587.46,5,0.15,32.38
+CA-2023-190052,2023-06-29,2023-07-01,Customer_71,Corporate,Central,Office Supplies,Binders,Binders Product 5,4474.83,13,0.15,701.32
+CA-2023-123500,2021-01-27,2021-02-02,Customer_63,Home Office,East,Office Supplies,Fasteners,Fasteners Product 34,3296.16,2,0.0,471.38
+CA-2024-191099,2024-04-24,2024-04-25,Customer_95,Consumer,East,Office Supplies,Binders,Binders Product 22,1009.31,14,0.15,-88.99
+CA-2024-195053,2023-10-20,2023-10-23,Customer_98,Home Office,Central,Technology,Phones,Phones Product 23,2384.37,10,0.15,408.34
+CA-2023-119316,2023-07-21,2023-07-22,Customer_16,Corporate,South,Office Supplies,Binders,Binders Product 41,4712.59,1,0.0,1514.34
+CA-2021-165291,2024-10-20,2024-10-21,Customer_23,Corporate,Central,Furniture,Labels,Labels Product 40,3119.93,13,0.0,930.75
+CA-2024-161082,2022-02-18,2022-02-21,Customer_85,Corporate,South,Technology,Machines,Machines Product 35,1724.64,14,0.2,-62.11
+CA-2021-156414,2021-09-01,2021-09-05,Customer_58,Corporate,South,Office Supplies,Fasteners,Fasteners Product 3,173.97,9,0.25,-2.94
+CA-2023-192544,2021-12-03,2021-12-07,Customer_56,Consumer,Central,Technology,Phones,Phones Product 32,3822.42,10,0.25,-488.63
+CA-2024-162378,2024-02-26,2024-03-04,Customer_21,Home Office,East,Office Supplies,Envelopes,Envelopes Product 32,2959.32,7,0.2,8.72
+CA-2023-142006,2021-05-06,2021-05-07,Customer_76,Consumer,West,Office Supplies,Envelopes,Envelopes Product 48,2924.0,13,0.25,-504.75
+CA-2021-156118,2022-12-08,2022-12-11,Customer_53,Corporate,East,Technology,Copiers,Copiers Product 16,1180.76,5,0.2,-206.06
+CA-2021-139965,2021-08-23,2021-08-26,Customer_22,Consumer,Central,Furniture,Tables,Tables Product 43,4318.21,10,0.2,304.1
+CA-2023-102674,2024-11-26,2024-11-30,Customer_76,Consumer,Central,Office Supplies,Supplies,Supplies Product 25,1618.88,2,0.3,-329.43
+CA-2022-144035,2023-10-15,2023-10-20,Customer_98,Home Office,Central,Furniture,Furnishings,Furnishings Product 20,1823.04,7,0.05,317.36
+CA-2021-170232,2022-03-15,2022-03-18,Customer_34,Consumer,Central,Technology,Phones,Phones Product 15,3126.62,2,0.25,-67.99
+CA-2021-177576,2022-11-21,2022-11-24,Customer_9,Home Office,South,Office Supplies,Binders,Binders Product 23,3980.3,11,0.3,-1032.67
+CA-2023-156742,2024-09-20,2024-09-25,Customer_41,Consumer,South,Office Supplies,Envelopes,Envelopes Product 40,2581.69,11,0.3,-479.5
+CA-2021-182292,2024-12-11,2024-12-16,Customer_24,Home Office,South,Furniture,Tables,Tables Product 18,4686.44,9,0.3,-776.42
+CA-2024-174202,2024-07-07,2024-07-08,Customer_67,Consumer,Central,Office Supplies,Binders,Binders Product 16,760.86,11,0.3,-197.76
+CA-2024-153773,2022-10-15,2022-10-22,Customer_9,Home Office,West,Office Supplies,Envelopes,Envelopes Product 19,3233.75,5,0.25,-306.01
+CA-2024-131258,2021-08-21,2021-08-23,Customer_25,Consumer,West,Office Supplies,Fasteners,Fasteners Product 32,2803.53,7,0.15,193.66
+CA-2021-126475,2021-11-23,2021-11-26,Customer_18,Consumer,Central,Office Supplies,Paper,Paper Product 36,888.17,14,0.0,345.62
+CA-2024-102609,2021-04-24,2021-05-01,Customer_11,Corporate,Central,Furniture,Tables,Tables Product 24,3361.64,2,0.15,530.97
+CA-2022-130938,2021-08-18,2021-08-23,Customer_95,Home Office,East,Technology,Machines,Machines Product 32,4423.98,4,0.2,-722.51
+CA-2023-143160,2024-04-11,2024-04-17,Customer_50,Home Office,West,Office Supplies,Binders,Binders Product 10,543.0,4,0.1,44.44
+CA-2023-177264,2021-04-25,2021-04-29,Customer_69,Corporate,East,Office Supplies,Supplies,Supplies Product 28,2379.52,4,0.1,508.81
+CA-2022-147578,2023-09-01,2023-09-07,Customer_48,Corporate,East,Technology,Accessories,Accessories Product 48,3314.49,1,0.25,0.79
+CA-2022-133158,2024-02-06,2024-02-10,Customer_40,Home Office,Central,Technology,Accessories,Accessories Product 35,4336.1,14,0.15,-36.68
+CA-2024-133493,2022-09-09,2022-09-10,Customer_97,Consumer,Central,Furniture,Chairs,Chairs Product 29,3160.45,13,0.3,-495.15
+CA-2021-135918,2021-06-14,2021-06-21,Customer_100,Corporate,South,Technology,Phones,Phones Product 22,3589.76,14,0.0,1246.8
+CA-2023-166366,2021-05-16,2021-05-19,Customer_54,Home Office,Central,Office Supplies,Paper,Paper Product 2,3812.26,11,0.25,-838.23
+CA-2024-184030,2021-10-06,2021-10-07,Customer_52,Consumer,Central,Office Supplies,Supplies,Supplies Product 6,563.03,4,0.2,7.92
+CA-2022-177858,2024-11-05,2024-11-09,Customer_41,Corporate,South,Technology,Copiers,Copiers Product 17,875.66,10,0.3,-220.43
+CA-2023-126039,2021-06-22,2021-06-26,Customer_48,Consumer,South,Office Supplies,Art,Art Product 37,1130.19,1,0.2,-6.63
+CA-2022-111662,2023-08-06,2023-08-08,Customer_34,Home Office,West,Furniture,Tables,Tables Product 40,2150.23,5,0.05,111.21
+CA-2023-122298,2024-03-07,2024-03-08,Customer_2,Home Office,South,Office Supplies,Art,Art Product 44,2475.8,4,0.25,-529.96
+CA-2023-137743,2023-10-10,2023-10-14,Customer_17,Corporate,West,Technology,Copiers,Copiers Product 19,3636.27,4,0.15,-257.77
+CA-2022-103771,2022-08-18,2022-08-21,Customer_31,Home Office,South,Furniture,Labels,Labels Product 38,3424.49,8,0.0,353.05
+CA-2022-142368,2024-11-20,2024-11-24,Customer_88,Consumer,South,Technology,Phones,Phones Product 48,2990.01,2,0.0,798.63
+CA-2021-143628,2022-04-26,2022-04-30,Customer_46,Home Office,East,Furniture,Labels,Labels Product 33,3102.09,5,0.15,236.93
+CA-2022-173342,2021-03-26,2021-03-31,Customer_23,Corporate,West,Technology,Phones,Phones Product 22,4390.7,3,0.0,857.04
+CA-2024-118585,2022-06-18,2022-06-19,Customer_41,Consumer,West,Office Supplies,Art,Art Product 18,3741.64,7,0.1,826.3
+CA-2023-180338,2022-06-25,2022-06-30,Customer_41,Corporate,West,Office Supplies,Paper,Paper Product 32,3820.74,3,0.2,213.62
+CA-2024-106975,2022-01-22,2022-01-24,Customer_7,Consumer,West,Furniture,Tables,Tables Product 17,826.14,8,0.15,-74.51
+CA-2024-105346,2023-06-24,2023-06-27,Customer_91,Home Office,South,Office Supplies,Fasteners,Fasteners Product 8,4230.73,14,0.05,262.71
+CA-2021-126703,2022-08-05,2022-08-07,Customer_22,Home Office,Central,Technology,Copiers,Copiers Product 38,4990.04,1,0.2,149.97
+CA-2022-154580,2021-06-07,2021-06-09,Customer_99,Corporate,East,Office Supplies,Appliances,Appliances Product 19,3409.75,11,0.0,744.18
+CA-2021-142406,2021-11-11,2021-11-12,Customer_11,Corporate,South,Office Supplies,Paper,Paper Product 18,2975.08,1,0.1,716.79
+CA-2024-142587,2024-03-11,2024-03-13,Customer_28,Consumer,Central,Office Supplies,Art,Art Product 4,3721.56,9,0.2,-318.5
+CA-2024-133444,2021-12-31,2022-01-02,Customer_99,Corporate,East,Furniture,Chairs,Chairs Product 11,1948.63,7,0.1,280.9
+CA-2022-115807,2022-09-04,2022-09-08,Customer_56,Home Office,Central,Technology,Copiers,Copiers Product 23,3330.95,14,0.1,345.74
+CA-2024-158385,2023-03-06,2023-03-10,Customer_35,Home Office,South,Furniture,Tables,Tables Product 24,3073.2,7,0.25,-452.36
+CA-2021-167284,2022-12-01,2022-12-05,Customer_87,Consumer,West,Office Supplies,Supplies,Supplies Product 41,3239.65,2,0.1,293.08
+CA-2021-162601,2022-09-08,2022-09-10,Customer_17,Home Office,Central,Furniture,Furnishings,Furnishings Product 28,1484.45,1,0.2,-262.81
+CA-2021-167294,2021-08-09,2021-08-14,Customer_55,Corporate,East,Office Supplies,Paper,Paper Product 47,2846.71,5,0.1,75.32
+CA-2021-165987,2021-02-03,2021-02-04,Customer_95,Home Office,South,Furniture,Chairs,Chairs Product 26,235.84,7,0.25,-43.8
+CA-2024-199267,2024-10-04,2024-10-08,Customer_80,Corporate,Central,Furniture,Chairs,Chairs Product 12,400.32,10,0.1,84.66
+CA-2021-156858,2023-12-31,2024-01-01,Customer_1,Corporate,East,Furniture,Chairs,Chairs Product 42,2390.83,12,0.15,324.28
+CA-2024-139688,2024-06-20,2024-06-27,Customer_79,Corporate,South,Office Supplies,Appliances,Appliances Product 9,684.22,4,0.0,235.91
+CA-2022-103514,2022-03-05,2022-03-09,Customer_84,Consumer,West,Office Supplies,Art,Art Product 41,4292.36,9,0.05,218.17
+CA-2024-119420,2023-08-29,2023-09-02,Customer_3,Consumer,West,Furniture,Tables,Tables Product 32,2362.73,14,0.15,119.48
+CA-2022-138644,2024-03-12,2024-03-19,Customer_51,Consumer,Central,Furniture,Bookcases,Bookcases Product 41,4239.67,7,0.15,549.4
+CA-2023-104851,2023-09-26,2023-09-30,Customer_63,Home Office,South,Furniture,Bookcases,Bookcases Product 34,104.91,10,0.1,12.17
+CA-2023-184974,2023-05-05,2023-05-09,Customer_15,Corporate,Central,Office Supplies,Paper,Paper Product 28,113.83,5,0.25,-24.74
+CA-2023-157424,2022-04-21,2022-04-26,Customer_29,Home Office,Central,Technology,Phones,Phones Product 9,4417.04,12,0.25,-697.4
+CA-2024-188225,2024-08-29,2024-09-04,Customer_47,Corporate,West,Technology,Copiers,Copiers Product 19,3456.58,2,0.25,-449.82
+CA-2022-126146,2021-11-17,2021-11-22,Customer_63,Consumer,South,Office Supplies,Envelopes,Envelopes Product 16,1055.07,1,0.0,219.07
+CA-2023-146798,2024-10-18,2024-10-20,Customer_23,Home Office,East,Furniture,Labels,Labels Product 28,578.71,4,0.0,155.44
+CA-2024-133793,2022-11-28,2022-12-05,Customer_46,Consumer,Central,Furniture,Furnishings,Furnishings Product 39,3350.73,12,0.0,1266.54
+CA-2024-159917,2021-08-16,2021-08-17,Customer_79,Home Office,East,Technology,Accessories,Accessories Product 33,536.0,11,0.0,193.64
+CA-2023-120582,2022-08-22,2022-08-28,Customer_57,Home Office,South,Technology,Accessories,Accessories Product 10,3238.99,6,0.3,-999.77
+CA-2022-157554,2023-05-02,2023-05-09,Customer_99,Consumer,West,Office Supplies,Envelopes,Envelopes Product 19,2530.06,2,0.1,156.18
+CA-2024-147270,2024-07-13,2024-07-19,Customer_32,Consumer,South,Furniture,Chairs,Chairs Product 28,2072.91,7,0.15,332.81
+CA-2023-103901,2023-06-26,2023-06-28,Customer_99,Consumer,East,Furniture,Labels,Labels Product 21,2014.24,13,0.05,312.65
+CA-2024-199508,2021-03-17,2021-03-23,Customer_83,Consumer,East,Technology,Machines,Machines Product 27,2015.99,11,0.25,-219.58
+CA-2023-194575,2022-10-05,2022-10-08,Customer_2,Corporate,West,Technology,Phones,Phones Product 29,3222.96,9,0.2,117.65
+CA-2024-191418,2022-12-09,2022-12-16,Customer_84,Corporate,West,Office Supplies,Appliances,Appliances Product 3,2691.79,7,0.25,-159.72
+CA-2022-168219,2024-01-13,2024-01-16,Customer_28,Consumer,Central,Technology,Machines,Machines Product 49,3182.07,1,0.0,1168.12
+CA-2023-131632,2022-09-15,2022-09-21,Customer_55,Home Office,East,Technology,Accessories,Accessories Product 24,1306.18,9,0.1,-16.79
+CA-2021-158816,2022-09-03,2022-09-08,Customer_95,Consumer,South,Office Supplies,Binders,Binders Product 48,4945.11,10,0.25,-33.12
+CA-2022-145919,2022-09-05,2022-09-08,Customer_86,Home Office,West,Technology,Phones,Phones Product 34,3690.19,2,0.1,387.23
+CA-2022-147352,2023-07-20,2023-07-21,Customer_19,Home Office,South,Office Supplies,Appliances,Appliances Product 6,320.35,3,0.15,-19.4
+CA-2021-148404,2024-10-18,2024-10-23,Customer_52,Home Office,South,Office Supplies,Supplies,Supplies Product 32,3185.94,8,0.25,13.73
+CA-2024-195907,2023-05-04,2023-05-11,Customer_21,Consumer,West,Office Supplies,Paper,Paper Product 30,655.63,12,0.2,38.67
+CA-2021-191025,2022-03-12,2022-03-16,Customer_61,Consumer,West,Technology,Machines,Machines Product 8,3011.99,7,0.0,410.41
+CA-2023-105279,2023-12-07,2023-12-09,Customer_16,Corporate,Central,Office Supplies,Envelopes,Envelopes Product 19,2434.77,13,0.05,164.69
+CA-2024-106376,2022-09-17,2022-09-20,Customer_28,Consumer,South,Furniture,Bookcases,Bookcases Product 36,1749.76,14,0.0,394.17
+CA-2023-174155,2023-07-16,2023-07-19,Customer_49,Corporate,West,Furniture,Furnishings,Furnishings Product 41,2310.07,8,0.25,-324.05
+CA-2023-111706,2024-07-03,2024-07-09,Customer_80,Corporate,South,Furniture,Tables,Tables Product 22,2709.56,11,0.15,259.5
+CA-2021-121707,2024-12-19,2024-12-20,Customer_74,Home Office,Central,Technology,Accessories,Accessories Product 42,2801.17,4,0.2,-104.9
+CA-2021-174743,2023-12-05,2023-12-07,Customer_97,Corporate,East,Furniture,Furnishings,Furnishings Product 12,4812.26,5,0.3,-1387.17
+CA-2024-111094,2023-12-29,2024-01-03,Customer_42,Corporate,East,Office Supplies,Art,Art Product 2,1706.38,3,0.15,-200.98
+CA-2023-150070,2022-06-11,2022-06-12,Customer_15,Consumer,West,Office Supplies,Binders,Binders Product 12,1285.22,2,0.05,150.42
+CA-2024-188946,2021-12-13,2021-12-14,Customer_79,Corporate,West,Furniture,Bookcases,Bookcases Product 20,1955.8,6,0.05,291.11
+CA-2023-133807,2023-02-09,2023-02-16,Customer_16,Consumer,West,Furniture,Furnishings,Furnishings Product 38,1190.09,9,0.3,-236.44
+CA-2021-135296,2021-05-05,2021-05-08,Customer_60,Home Office,South,Furniture,Tables,Tables Product 2,2043.39,4,0.0,369.34
+CA-2021-132285,2024-02-11,2024-02-17,Customer_17,Corporate,South,Office Supplies,Appliances,Appliances Product 41,2507.16,13,0.05,343.46
+CA-2022-132133,2024-01-06,2024-01-10,Customer_72,Corporate,East,Furniture,Tables,Tables Product 40,1453.35,3,0.0,171.57
+CA-2024-135822,2024-05-09,2024-05-12,Customer_88,Corporate,Central,Technology,Copiers,Copiers Product 38,4205.01,5,0.0,624.13
+CA-2021-139405,2021-07-03,2021-07-07,Customer_90,Consumer,West,Technology,Machines,Machines Product 28,1062.14,9,0.3,-270.32
+CA-2023-183252,2022-06-20,2022-06-27,Customer_91,Corporate,Central,Furniture,Labels,Labels Product 22,1061.01,10,0.1,-48.0
+CA-2022-184730,2021-01-05,2021-01-10,Customer_61,Consumer,East,Technology,Copiers,Copiers Product 27,2783.4,12,0.25,-357.13
+CA-2024-170533,2021-06-16,2021-06-23,Customer_84,Home Office,East,Technology,Accessories,Accessories Product 43,2231.43,2,0.1,539.14
+CA-2024-178815,2023-01-04,2023-01-08,Customer_23,Home Office,East,Furniture,Tables,Tables Product 24,4681.88,8,0.0,779.33
+CA-2021-199407,2022-07-30,2022-08-05,Customer_91,Corporate,West,Furniture,Furnishings,Furnishings Product 41,1522.86,12,0.05,145.09
+CA-2024-147579,2021-03-17,2021-03-20,Customer_64,Home Office,West,Furniture,Chairs,Chairs Product 41,1986.47,14,0.1,239.83
+CA-2024-122344,2024-02-05,2024-02-07,Customer_85,Home Office,West,Furniture,Furnishings,Furnishings Product 9,3732.41,3,0.1,858.71
+CA-2022-168561,2022-07-16,2022-07-18,Customer_87,Consumer,Central,Technology,Phones,Phones Product 1,4690.07,11,0.25,37.16
+CA-2021-142336,2023-06-05,2023-06-12,Customer_53,Corporate,East,Technology,Phones,Phones Product 32,1813.74,13,0.0,662.27
+CA-2022-106155,2022-07-24,2022-07-28,Customer_69,Corporate,Central,Furniture,Tables,Tables Product 13,1680.18,10,0.3,-575.27
+CA-2022-190380,2023-05-18,2023-05-19,Customer_32,Consumer,West,Office Supplies,Envelopes,Envelopes Product 5,3133.71,2,0.0,764.59
+CA-2021-177664,2024-07-06,2024-07-09,Customer_33,Consumer,East,Office Supplies,Binders,Binders Product 22,4164.26,14,0.1,441.01
+CA-2022-109556,2024-05-13,2024-05-18,Customer_57,Consumer,South,Technology,Accessories,Accessories Product 6,4872.88,1,0.15,-151.14
+CA-2021-116716,2021-05-07,2021-05-14,Customer_57,Consumer,Central,Technology,Phones,Phones Product 5,518.12,1,0.2,-95.51
+CA-2024-152649,2021-07-16,2021-07-21,Customer_97,Corporate,West,Technology,Accessories,Accessories Product 30,1925.76,13,0.15,267.64
+CA-2021-144514,2024-08-26,2024-09-01,Customer_4,Corporate,Central,Technology,Copiers,Copiers Product 7,522.42,10,0.25,-133.08
+CA-2022-175132,2021-09-16,2021-09-22,Customer_66,Corporate,Central,Office Supplies,Fasteners,Fasteners Product 47,3108.05,3,0.05,206.07
+CA-2021-107928,2021-09-19,2021-09-22,Customer_75,Corporate,Central,Office Supplies,Supplies,Supplies Product 35,3879.72,3,0.15,-125.69
+CA-2023-138150,2023-01-26,2023-01-27,Customer_67,Home Office,West,Furniture,Chairs,Chairs Product 33,4097.73,9,0.3,-1367.08
+CA-2023-125612,2022-02-15,2022-02-21,Customer_26,Consumer,Central,Furniture,Tables,Tables Product 45,3462.29,8,0.2,26.74
+CA-2023-180753,2022-09-06,2022-09-10,Customer_43,Consumer,East,Office Supplies,Art,Art Product 3,2484.69,1,0.25,-517.05
+CA-2022-161149,2024-07-01,2024-07-03,Customer_31,Corporate,Central,Technology,Phones,Phones Product 14,2007.56,14,0.0,419.27
+CA-2021-146908,2021-03-03,2021-03-08,Customer_15,Consumer,Central,Office Supplies,Binders,Binders Product 41,2932.58,13,0.1,-108.0
+CA-2021-126099,2022-02-10,2022-02-13,Customer_23,Consumer,Central,Technology,Copiers,Copiers Product 22,4239.2,4,0.05,355.23
+CA-2022-134313,2021-07-27,2021-07-28,Customer_87,Consumer,South,Technology,Accessories,Accessories Product 22,4681.21,5,0.15,-247.89
+CA-2023-186626,2021-12-17,2021-12-22,Customer_80,Corporate,East,Furniture,Chairs,Chairs Product 9,3976.54,4,0.2,-344.14
+CA-2023-141674,2024-05-12,2024-05-16,Customer_82,Consumer,East,Technology,Copiers,Copiers Product 35,1477.97,3,0.1,35.7
+CA-2023-116575,2023-11-07,2023-11-12,Customer_63,Consumer,East,Office Supplies,Art,Art Product 43,3078.28,3,0.2,-257.24
+CA-2023-165350,2023-11-29,2023-12-03,Customer_23,Corporate,Central,Technology,Phones,Phones Product 46,4779.2,8,0.1,594.32
+CA-2021-127158,2022-03-26,2022-03-28,Customer_58,Consumer,South,Furniture,Labels,Labels Product 28,4444.66,10,0.05,1358.51
+CA-2023-133361,2024-02-02,2024-02-03,Customer_18,Consumer,Central,Office Supplies,Supplies,Supplies Product 23,1158.59,1,0.15,33.23
+CA-2023-155850,2023-07-13,2023-07-17,Customer_56,Corporate,Central,Office Supplies,Envelopes,Envelopes Product 18,1918.03,3,0.15,-105.23
+CA-2021-147067,2021-06-18,2021-06-21,Customer_65,Home Office,East,Office Supplies,Binders,Binders Product 7,601.75,6,0.0,158.75
+CA-2023-125774,2024-10-14,2024-10-17,Customer_33,Corporate,Central,Furniture,Furnishings,Furnishings Product 9,4992.04,13,0.25,-264.85
+CA-2023-101118,2022-09-06,2022-09-09,Customer_45,Corporate,South,Technology,Accessories,Accessories Product 31,3273.91,13,0.05,931.89
+CA-2022-129743,2022-03-06,2022-03-10,Customer_30,Home Office,South,Technology,Phones,Phones Product 22,3961.66,6,0.3,-1163.33
+CA-2024-127470,2023-06-18,2023-06-22,Customer_72,Consumer,Central,Furniture,Furnishings,Furnishings Product 9,1534.8,12,0.0,383.61
+CA-2023-144541,2022-04-07,2022-04-11,Customer_55,Home Office,South,Technology,Machines,Machines Product 21,2938.91,10,0.3,-1000.22
+CA-2022-120144,2022-11-08,2022-11-13,Customer_81,Home Office,South,Office Supplies,Binders,Binders Product 26,327.91,7,0.05,54.9
+CA-2023-174647,2023-07-14,2023-07-20,Customer_39,Consumer,West,Furniture,Furnishings,Furnishings Product 12,169.98,12,0.2,-9.08
+CA-2022-126083,2021-05-23,2021-05-27,Customer_37,Consumer,West,Office Supplies,Paper,Paper Product 34,359.2,1,0.1,37.92
+CA-2022-142830,2023-04-22,2023-04-26,Customer_21,Consumer,West,Technology,Phones,Phones Product 31,3718.28,7,0.3,-1071.07
+CA-2022-140600,2023-06-05,2023-06-12,Customer_91,Home Office,South,Furniture,Furnishings,Furnishings Product 37,4696.38,10,0.05,825.35
+CA-2024-136102,2022-02-18,2022-02-19,Customer_19,Corporate,East,Office Supplies,Supplies,Supplies Product 16,2634.02,10,0.15,34.4
+CA-2021-196638,2021-07-06,2021-07-09,Customer_83,Corporate,Central,Technology,Machines,Machines Product 26,3069.01,13,0.3,-912.91
+CA-2022-123537,2024-06-19,2024-06-25,Customer_56,Corporate,South,Technology,Copiers,Copiers Product 45,2847.39,7,0.25,24.79
+CA-2022-120700,2022-07-15,2022-07-21,Customer_69,Corporate,East,Technology,Copiers,Copiers Product 32,2062.28,13,0.2,-337.45
+CA-2023-110031,2021-08-04,2021-08-09,Customer_99,Corporate,South,Office Supplies,Binders,Binders Product 17,1044.79,1,0.15,-122.22
+CA-2024-149958,2022-12-05,2022-12-11,Customer_52,Consumer,South,Furniture,Bookcases,Bookcases Product 17,582.27,3,0.1,87.97
+CA-2024-163538,2023-08-03,2023-08-04,Customer_11,Home Office,West,Technology,Phones,Phones Product 9,2359.23,5,0.3,-711.52
+CA-2021-179559,2021-07-25,2021-07-27,Customer_38,Consumer,South,Furniture,Bookcases,Bookcases Product 43,3820.31,11,0.1,-15.09
+CA-2023-123322,2022-03-20,2022-03-26,Customer_5,Home Office,West,Office Supplies,Paper,Paper Product 4,4184.14,13,0.2,-32.2
+CA-2021-151199,2024-11-14,2024-11-17,Customer_57,Consumer,East,Furniture,Tables,Tables Product 50,1016.67,4,0.1,226.34
+CA-2022-111978,2021-02-02,2021-02-06,Customer_4,Consumer,Central,Furniture,Bookcases,Bookcases Product 15,4794.14,2,0.3,-476.46
+CA-2022-194897,2021-12-09,2021-12-10,Customer_54,Home Office,East,Office Supplies,Envelopes,Envelopes Product 36,3137.66,10,0.05,957.92
+CA-2024-156083,2021-09-05,2021-09-07,Customer_28,Consumer,Central,Office Supplies,Binders,Binders Product 1,2016.68,6,0.0,437.13
+CA-2024-128848,2021-05-16,2021-05-22,Customer_36,Home Office,Central,Furniture,Bookcases,Bookcases Product 14,2061.37,13,0.2,-103.33
+CA-2021-193392,2024-01-04,2024-01-11,Customer_73,Consumer,Central,Furniture,Furnishings,Furnishings Product 21,4907.27,12,0.15,384.58
+CA-2022-143522,2021-12-26,2022-01-01,Customer_98,Home Office,Central,Technology,Phones,Phones Product 5,1682.18,10,0.2,-109.89
+CA-2022-165984,2024-04-18,2024-04-24,Customer_2,Consumer,East,Technology,Accessories,Accessories Product 20,1189.62,7,0.3,-329.45
+CA-2021-107854,2021-10-09,2021-10-12,Customer_64,Corporate,West,Furniture,Tables,Tables Product 14,3213.77,4,0.25,-307.16
+CA-2024-196895,2022-11-05,2022-11-07,Customer_36,Corporate,East,Technology,Phones,Phones Product 42,4065.43,13,0.0,685.85
+CA-2023-144922,2022-05-12,2022-05-14,Customer_70,Consumer,West,Technology,Copiers,Copiers Product 39,4364.8,9,0.1,22.1
+CA-2021-108469,2023-10-04,2023-10-05,Customer_25,Consumer,West,Furniture,Chairs,Chairs Product 6,876.64,9,0.3,-97.68
+CA-2022-130973,2023-11-06,2023-11-07,Customer_55,Home Office,South,Office Supplies,Binders,Binders Product 47,995.71,7,0.05,205.87
+CA-2023-137401,2024-03-26,2024-03-30,Customer_82,Consumer,Central,Office Supplies,Appliances,Appliances Product 24,1997.24,3,0.15,14.81
+CA-2024-199657,2021-11-16,2021-11-23,Customer_62,Consumer,South,Office Supplies,Art,Art Product 6,3796.7,5,0.2,-147.47
+CA-2022-133723,2023-02-19,2023-02-23,Customer_40,Corporate,Central,Office Supplies,Supplies,Supplies Product 39,2409.41,6,0.05,576.95
+CA-2022-120280,2022-01-24,2022-01-25,Customer_2,Home Office,Central,Office Supplies,Fasteners,Fasteners Product 27,4702.02,12,0.1,306.62
+CA-2023-184023,2024-04-19,2024-04-20,Customer_53,Consumer,East,Office Supplies,Supplies,Supplies Product 11,979.2,7,0.1,177.61
+CA-2023-166795,2024-12-23,2024-12-27,Customer_82,Home Office,Central,Technology,Accessories,Accessories Product 42,1932.81,7,0.25,-388.42
+CA-2024-104522,2023-01-11,2023-01-17,Customer_91,Home Office,East,Technology,Copiers,Copiers Product 17,3031.12,11,0.05,307.01
+CA-2022-101617,2021-08-28,2021-09-04,Customer_12,Home Office,South,Office Supplies,Paper,Paper Product 38,4870.99,2,0.2,355.51
+CA-2024-121734,2023-05-25,2023-05-28,Customer_89,Corporate,South,Technology,Machines,Machines Product 47,2063.93,12,0.3,-667.35
+CA-2023-118705,2022-07-05,2022-07-11,Customer_27,Home Office,South,Technology,Machines,Machines Product 1,4935.26,14,0.15,-614.57
+CA-2021-191267,2023-05-06,2023-05-11,Customer_54,Home Office,Central,Technology,Phones,Phones Product 11,890.24,3,0.25,-208.94
+CA-2024-123853,2023-10-27,2023-10-28,Customer_58,Home Office,West,Furniture,Chairs,Chairs Product 4,3752.08,13,0.3,-1097.24
+CA-2024-157767,2024-07-07,2024-07-12,Customer_14,Home Office,West,Furniture,Labels,Labels Product 6,1894.87,5,0.0,383.99
+CA-2022-162638,2023-09-21,2023-09-27,Customer_98,Consumer,East,Furniture,Labels,Labels Product 49,4776.52,11,0.2,175.6
+CA-2021-112693,2022-03-09,2022-03-14,Customer_1,Corporate,Central,Office Supplies,Fasteners,Fasteners Product 49,1691.78,7,0.1,103.6
+CA-2023-141317,2022-05-06,2022-05-09,Customer_86,Corporate,South,Technology,Accessories,Accessories Product 23,4366.66,13,0.0,440.71
+CA-2024-195056,2021-10-12,2021-10-13,Customer_78,Consumer,Central,Technology,Copiers,Copiers Product 24,2265.07,11,0.25,-31.81
+CA-2024-186537,2022-01-20,2022-01-21,Customer_82,Corporate,East,Technology,Machines,Machines Product 3,4848.29,12,0.1,743.63
+CA-2022-179529,2023-09-20,2023-09-24,Customer_95,Home Office,East,Office Supplies,Fasteners,Fasteners Product 31,4934.49,14,0.25,-16.97
+CA-2024-138517,2024-05-28,2024-05-30,Customer_92,Consumer,East,Furniture,Tables,Tables Product 6,1513.73,11,0.2,145.57
+CA-2024-122027,2023-07-03,2023-07-04,Customer_62,Home Office,West,Furniture,Chairs,Chairs Product 11,3768.73,11,0.25,-935.29
+CA-2024-193816,2021-03-01,2021-03-03,Customer_42,Corporate,Central,Furniture,Labels,Labels Product 43,2386.75,11,0.0,715.17
+CA-2024-111854,2024-11-17,2024-11-20,Customer_29,Home Office,East,Technology,Machines,Machines Product 25,4551.73,12,0.25,-261.69
+CA-2024-130587,2022-04-03,2022-04-06,Customer_15,Corporate,East,Furniture,Bookcases,Bookcases Product 22,3705.5,4,0.25,28.17
+CA-2023-116700,2022-10-04,2022-10-08,Customer_74,Home Office,East,Office Supplies,Appliances,Appliances Product 38,2682.66,14,0.15,453.25
+CA-2023-147844,2024-10-23,2024-10-30,Customer_17,Home Office,West,Furniture,Tables,Tables Product 1,2696.08,8,0.1,-17.77
+CA-2023-128692,2023-10-21,2023-10-27,Customer_59,Consumer,Central,Furniture,Bookcases,Bookcases Product 39,1607.5,9,0.25,-382.52
+CA-2024-182716,2022-03-18,2022-03-22,Customer_38,Home Office,South,Furniture,Labels,Labels Product 10,4141.14,4,0.3,-539.19
+CA-2022-191803,2021-04-18,2021-04-25,Customer_100,Consumer,South,Technology,Phones,Phones Product 20,4922.1,11,0.3,-1487.67
+CA-2021-171819,2023-03-15,2023-03-18,Customer_55,Home Office,South,Office Supplies,Art,Art Product 26,1961.4,9,0.25,-372.84
+CA-2022-191895,2024-01-28,2024-02-01,Customer_13,Consumer,Central,Technology,Accessories,Accessories Product 46,1527.33,11,0.05,302.64
+CA-2024-191220,2023-09-16,2023-09-19,Customer_19,Consumer,West,Technology,Copiers,Copiers Product 48,3259.68,6,0.25,-59.19
+CA-2021-188908,2021-10-30,2021-11-03,Customer_55,Home Office,West,Furniture,Bookcases,Bookcases Product 23,4871.05,3,0.0,658.59
+CA-2023-177777,2023-06-08,2023-06-10,Customer_81,Home Office,South,Furniture,Bookcases,Bookcases Product 8,1211.87,8,0.1,189.53
+CA-2022-185563,2023-02-08,2023-02-15,Customer_89,Home Office,East,Office Supplies,Art,Art Product 42,1916.68,11,0.25,-271.14
+CA-2021-115728,2021-08-27,2021-08-28,Customer_16,Corporate,West,Furniture,Furnishings,Furnishings Product 37,4936.87,8,0.1,780.61
+CA-2021-177709,2022-01-06,2022-01-10,Customer_62,Home Office,South,Office Supplies,Supplies,Supplies Product 9,506.21,2,0.25,-1.18
+CA-2022-153127,2024-12-06,2024-12-07,Customer_51,Home Office,South,Furniture,Furnishings,Furnishings Product 38,2699.52,14,0.3,-417.05
+CA-2022-186321,2021-08-29,2021-08-31,Customer_77,Home Office,West,Furniture,Furnishings,Furnishings Product 29,4004.56,2,0.0,555.21
+CA-2022-185542,2021-11-27,2021-11-28,Customer_72,Corporate,East,Furniture,Bookcases,Bookcases Product 33,1499.9,9,0.05,227.86
+CA-2021-132550,2022-09-08,2022-09-09,Customer_67,Corporate,South,Furniture,Furnishings,Furnishings Product 32,3478.56,9,0.1,458.65
+CA-2022-190168,2021-07-22,2021-07-28,Customer_6,Consumer,East,Furniture,Chairs,Chairs Product 20,4281.87,4,0.05,880.54
+CA-2022-177566,2023-01-06,2023-01-09,Customer_17,Home Office,South,Furniture,Furnishings,Furnishings Product 17,1310.77,11,0.05,190.08
+CA-2021-133315,2024-10-17,2024-10-21,Customer_89,Consumer,West,Furniture,Labels,Labels Product 41,3487.05,4,0.25,-569.64
+CA-2022-155009,2021-11-11,2021-11-14,Customer_56,Corporate,East,Technology,Copiers,Copiers Product 5,1357.92,9,0.0,414.43
+CA-2024-108645,2022-11-06,2022-11-12,Customer_12,Corporate,Central,Office Supplies,Binders,Binders Product 15,1375.5,2,0.15,232.25
+CA-2022-149628,2021-08-04,2021-08-11,Customer_16,Consumer,Central,Technology,Phones,Phones Product 7,2649.51,12,0.2,157.96
+CA-2023-179621,2021-07-22,2021-07-23,Customer_22,Corporate,South,Furniture,Labels,Labels Product 48,3392.28,13,0.2,-117.03
+CA-2024-162503,2024-04-28,2024-04-30,Customer_34,Consumer,West,Technology,Copiers,Copiers Product 10,1900.22,12,0.1,-64.87
+CA-2023-192733,2022-05-26,2022-06-01,Customer_78,Corporate,South,Furniture,Tables,Tables Product 23,3994.36,9,0.1,130.8
+CA-2024-168235,2022-04-14,2022-04-17,Customer_82,Consumer,Central,Office Supplies,Art,Art Product 21,4227.78,11,0.0,520.05
+CA-2022-112272,2021-12-05,2021-12-10,Customer_8,Consumer,Central,Technology,Phones,Phones Product 1,4811.21,7,0.25,-588.87
+CA-2022-162869,2023-10-17,2023-10-22,Customer_88,Home Office,East,Office Supplies,Appliances,Appliances Product 40,959.02,14,0.25,-261.63
+CA-2024-192090,2023-12-31,2024-01-06,Customer_45,Consumer,East,Technology,Phones,Phones Product 11,3375.87,13,0.2,240.16
+CA-2022-109846,2023-01-22,2023-01-29,Customer_18,Home Office,Central,Furniture,Tables,Tables Product 32,1901.68,6,0.0,382.97
+CA-2022-170663,2021-08-30,2021-09-02,Customer_39,Corporate,Central,Office Supplies,Binders,Binders Product 1,3692.75,10,0.15,-220.68
+CA-2023-184275,2023-11-22,2023-11-29,Customer_5,Corporate,South,Furniture,Labels,Labels Product 1,3081.5,6,0.1,173.08
+CA-2021-145838,2022-01-17,2022-01-21,Customer_46,Consumer,East,Office Supplies,Fasteners,Fasteners Product 13,432.87,9,0.05,64.16
+CA-2024-100905,2021-11-15,2021-11-22,Customer_85,Corporate,West,Office Supplies,Fasteners,Fasteners Product 24,1503.43,7,0.05,279.53
+CA-2023-114246,2023-06-18,2023-06-24,Customer_57,Consumer,West,Office Supplies,Paper,Paper Product 28,38.99,14,0.25,-8.4
+CA-2022-137342,2021-03-24,2021-03-26,Customer_51,Corporate,Central,Furniture,Chairs,Chairs Product 43,1002.97,8,0.25,19.94
+CA-2021-155193,2023-09-29,2023-10-04,Customer_64,Home Office,West,Office Supplies,Art,Art Product 49,3903.88,7,0.2,69.48
+CA-2024-117225,2021-08-13,2021-08-14,Customer_3,Consumer,West,Office Supplies,Supplies,Supplies Product 1,3839.25,4,0.0,1165.19
+CA-2023-156317,2024-05-07,2024-05-13,Customer_2,Corporate,South,Office Supplies,Envelopes,Envelopes Product 32,422.25,7,0.05,88.79
+CA-2022-132698,2022-07-30,2022-08-06,Customer_15,Corporate,West,Technology,Phones,Phones Product 13,2374.73,13,0.3,-757.73
+CA-2022-124729,2024-04-25,2024-05-01,Customer_82,Consumer,West,Furniture,Chairs,Chairs Product 26,201.45,4,0.05,30.8
+CA-2022-111919,2021-04-15,2021-04-19,Customer_53,Home Office,Central,Technology,Copiers,Copiers Product 15,1687.53,8,0.0,426.88
+CA-2021-139883,2021-08-14,2021-08-17,Customer_47,Corporate,Central,Technology,Phones,Phones Product 16,1606.01,1,0.05,59.85
+CA-2021-186563,2022-10-21,2022-10-23,Customer_37,Corporate,Central,Technology,Accessories,Accessories Product 28,932.35,8,0.1,46.88
+CA-2021-112699,2024-10-02,2024-10-03,Customer_88,Home Office,West,Office Supplies,Envelopes,Envelopes Product 48,4052.08,12,0.3,-702.33
+CA-2023-131228,2024-08-24,2024-08-27,Customer_27,Home Office,South,Furniture,Bookcases,Bookcases Product 9,3151.5,10,0.0,353.95
+CA-2022-125287,2024-12-14,2024-12-18,Customer_13,Consumer,Central,Office Supplies,Paper,Paper Product 31,4948.33,4,0.2,80.32
+CA-2021-116755,2022-01-28,2022-02-01,Customer_71,Home Office,Central,Technology,Machines,Machines Product 24,2247.93,12,0.0,839.05
+CA-2021-163284,2023-05-09,2023-05-14,Customer_65,Consumer,West,Technology,Machines,Machines Product 45,4837.76,5,0.0,1870.96
+CA-2021-190938,2022-01-25,2022-01-31,Customer_51,Corporate,East,Furniture,Tables,Tables Product 49,2551.3,9,0.3,-594.26
+CA-2023-127122,2022-01-12,2022-01-13,Customer_21,Home Office,West,Technology,Accessories,Accessories Product 33,2282.65,12,0.25,-268.16
+CA-2023-128879,2022-08-30,2022-09-05,Customer_35,Home Office,East,Furniture,Chairs,Chairs Product 3,2672.49,5,0.0,780.06
+CA-2023-117428,2022-07-08,2022-07-15,Customer_7,Home Office,West,Furniture,Furnishings,Furnishings Product 8,16.99,6,0.25,-1.59
+CA-2023-142540,2021-06-20,2021-06-26,Customer_71,Corporate,West,Office Supplies,Supplies,Supplies Product 19,1629.93,1,0.25,-49.26
+CA-2023-128741,2022-07-27,2022-07-29,Customer_33,Consumer,East,Technology,Phones,Phones Product 42,1294.15,11,0.25,-121.26
+CA-2022-157958,2022-03-28,2022-03-31,Customer_35,Consumer,South,Furniture,Tables,Tables Product 15,3651.76,7,0.1,-20.08
+CA-2024-112280,2023-10-13,2023-10-15,Customer_59,Consumer,West,Furniture,Furnishings,Furnishings Product 32,4717.34,3,0.25,-898.12
+CA-2023-121354,2021-12-30,2022-01-06,Customer_51,Home Office,West,Furniture,Chairs,Chairs Product 5,2137.71,8,0.25,34.45
+CA-2021-194936,2023-12-15,2023-12-17,Customer_94,Consumer,East,Office Supplies,Fasteners,Fasteners Product 2,559.08,1,0.3,-56.38
+CA-2021-117324,2022-05-24,2022-05-31,Customer_11,Corporate,West,Technology,Accessories,Accessories Product 1,4788.51,2,0.2,99.79
+CA-2023-192727,2021-06-24,2021-06-26,Customer_18,Corporate,South,Furniture,Labels,Labels Product 22,2399.75,4,0.0,631.27
+CA-2023-182245,2024-01-19,2024-01-20,Customer_3,Consumer,East,Technology,Machines,Machines Product 7,2562.6,14,0.15,-211.29
+CA-2022-103145,2022-04-10,2022-04-14,Customer_50,Consumer,Central,Technology,Machines,Machines Product 15,4609.24,11,0.15,373.49
+CA-2021-164463,2021-12-14,2021-12-15,Customer_29,Consumer,Central,Office Supplies,Appliances,Appliances Product 40,1675.29,6,0.0,617.64
+CA-2022-123339,2023-05-28,2023-06-02,Customer_43,Home Office,West,Technology,Phones,Phones Product 10,4466.66,11,0.1,613.84
+CA-2023-145663,2021-08-01,2021-08-04,Customer_64,Home Office,Central,Office Supplies,Art,Art Product 46,3995.43,13,0.0,1432.42
+CA-2022-185964,2021-10-28,2021-10-31,Customer_19,Corporate,South,Technology,Phones,Phones Product 5,574.69,7,0.25,-110.03
+CA-2021-142343,2021-09-19,2021-09-21,Customer_99,Corporate,Central,Office Supplies,Fasteners,Fasteners Product 28,2411.63,7,0.2,91.76
+CA-2023-118116,2024-09-01,2024-09-03,Customer_50,Corporate,South,Technology,Phones,Phones Product 35,2685.7,4,0.15,-268.34
+CA-2024-169067,2024-03-29,2024-04-05,Customer_89,Home Office,West,Technology,Accessories,Accessories Product 16,1814.93,4,0.3,-625.89
+CA-2024-117510,2021-08-14,2021-08-15,Customer_45,Corporate,West,Office Supplies,Fasteners,Fasteners Product 10,4177.91,9,0.15,-218.3
+CA-2022-107322,2021-10-10,2021-10-11,Customer_90,Home Office,West,Office Supplies,Paper,Paper Product 2,3483.65,7,0.1,-117.66
+CA-2021-186867,2024-04-06,2024-04-07,Customer_62,Home Office,West,Furniture,Chairs,Chairs Product 24,714.97,4,0.0,74.17
+CA-2024-119623,2022-01-09,2022-01-13,Customer_96,Consumer,Central,Office Supplies,Fasteners,Fasteners Product 47,1693.31,13,0.25,-112.48
+CA-2023-114583,2021-11-16,2021-11-17,Customer_83,Consumer,West,Technology,Copiers,Copiers Product 1,1987.99,7,0.25,18.83
+CA-2024-172634,2024-12-27,2025-01-03,Customer_34,Home Office,Central,Technology,Copiers,Copiers Product 28,4657.94,5,0.0,1194.53
+CA-2022-197404,2022-03-10,2022-03-14,Customer_80,Consumer,West,Office Supplies,Binders,Binders Product 48,4880.18,10,0.3,-1595.02
+CA-2024-162575,2022-10-04,2022-10-10,Customer_83,Corporate,South,Furniture,Bookcases,Bookcases Product 24,3236.77,4,0.1,-56.58
+CA-2021-147540,2024-05-20,2024-05-27,Customer_43,Consumer,West,Office Supplies,Binders,Binders Product 35,541.26,4,0.2,-106.47
+CA-2023-124607,2024-02-04,2024-02-06,Customer_82,Consumer,West,Office Supplies,Appliances,Appliances Product 37,2828.34,10,0.3,-579.41
+CA-2021-141232,2021-07-10,2021-07-13,Customer_2,Corporate,Central,Office Supplies,Supplies,Supplies Product 13,1579.22,7,0.25,-265.7
+CA-2022-192098,2024-10-13,2024-10-14,Customer_43,Corporate,East,Technology,Copiers,Copiers Product 2,2940.01,7,0.15,149.67
+CA-2021-138026,2021-11-27,2021-11-29,Customer_88,Corporate,East,Technology,Accessories,Accessories Product 46,1165.53,4,0.3,-169.66
+CA-2022-194182,2021-11-26,2021-12-01,Customer_67,Home Office,Central,Office Supplies,Art,Art Product 9,1701.71,6,0.2,96.63
+CA-2024-105244,2024-12-30,2025-01-06,Customer_88,Corporate,West,Furniture,Furnishings,Furnishings Product 39,384.24,3,0.2,-4.48
+CA-2024-112767,2021-01-31,2021-02-02,Customer_99,Corporate,East,Office Supplies,Appliances,Appliances Product 30,1575.46,5,0.05,71.6
+CA-2023-146316,2021-07-02,2021-07-03,Customer_23,Home Office,South,Office Supplies,Fasteners,Fasteners Product 17,3818.1,8,0.25,8.58
+CA-2021-174545,2023-09-27,2023-09-28,Customer_47,Corporate,South,Office Supplies,Art,Art Product 40,4586.53,3,0.15,-68.71
+CA-2023-148979,2021-06-20,2021-06-26,Customer_53,Home Office,South,Office Supplies,Paper,Paper Product 3,3106.86,11,0.0,1001.38
+CA-2022-191717,2024-02-23,2024-02-24,Customer_20,Consumer,Central,Office Supplies,Binders,Binders Product 37,2002.41,2,0.05,283.27
+CA-2024-187706,2021-07-11,2021-07-14,Customer_60,Corporate,South,Furniture,Bookcases,Bookcases Product 12,3661.57,7,0.3,-805.79
+CA-2024-143086,2021-05-13,2021-05-16,Customer_44,Home Office,South,Furniture,Tables,Tables Product 8,1399.09,1,0.2,-214.45
+CA-2024-119072,2024-08-04,2024-08-06,Customer_41,Home Office,East,Technology,Phones,Phones Product 4,4682.93,6,0.3,-1034.77
+CA-2024-127973,2021-04-21,2021-04-23,Customer_3,Home Office,South,Office Supplies,Envelopes,Envelopes Product 41,888.77,3,0.0,161.91
+CA-2021-139103,2024-12-29,2025-01-02,Customer_54,Home Office,West,Technology,Machines,Machines Product 12,4154.44,2,0.15,-93.04
+CA-2023-121565,2022-02-11,2022-02-14,Customer_54,Corporate,South,Technology,Copiers,Copiers Product 45,2189.55,12,0.2,-182.3
+CA-2021-173519,2024-05-07,2024-05-09,Customer_10,Home Office,West,Office Supplies,Paper,Paper Product 47,3716.75,12,0.25,-669.18
+CA-2022-160117,2021-10-30,2021-11-03,Customer_41,Consumer,South,Office Supplies,Supplies,Supplies Product 47,28.35,8,0.3,-2.63
+CA-2024-183744,2024-03-30,2024-03-31,Customer_5,Consumer,West,Office Supplies,Paper,Paper Product 35,3874.18,10,0.15,-233.07
+CA-2022-125055,2024-10-23,2024-10-28,Customer_2,Corporate,Central,Furniture,Labels,Labels Product 20,2515.41,14,0.0,779.26
+CA-2024-154270,2023-04-21,2023-04-24,Customer_46,Home Office,South,Technology,Machines,Machines Product 8,4632.48,8,0.15,-60.52
+CA-2022-171141,2023-06-12,2023-06-16,Customer_37,Home Office,South,Technology,Machines,Machines Product 45,3105.68,14,0.0,1237.95
+CA-2021-111749,2024-08-23,2024-08-24,Customer_79,Corporate,East,Office Supplies,Paper,Paper Product 49,3122.89,9,0.0,905.82
+CA-2021-187518,2022-08-17,2022-08-24,Customer_54,Consumer,West,Office Supplies,Supplies,Supplies Product 25,581.36,14,0.15,93.11
+CA-2023-160810,2023-04-26,2023-05-03,Customer_83,Home Office,South,Furniture,Labels,Labels Product 15,2542.73,5,0.25,-497.49
+CA-2024-188250,2022-05-10,2022-05-11,Customer_54,Consumer,East,Furniture,Chairs,Chairs Product 24,4205.44,9,0.3,-536.73
+CA-2023-143920,2021-12-16,2021-12-21,Customer_56,Consumer,South,Furniture,Furnishings,Furnishings Product 42,1972.66,1,0.3,-138.91
+CA-2024-116891,2024-07-27,2024-07-31,Customer_94,Consumer,South,Office Supplies,Supplies,Supplies Product 11,2192.63,2,0.25,-75.97
+CA-2021-182764,2024-03-27,2024-04-03,Customer_51,Home Office,Central,Technology,Copiers,Copiers Product 21,1026.78,2,0.0,237.42
+CA-2022-103646,2024-06-19,2024-06-25,Customer_70,Consumer,South,Furniture,Chairs,Chairs Product 30,3175.97,13,0.1,18.95
+CA-2022-138918,2022-02-01,2022-02-06,Customer_32,Home Office,South,Office Supplies,Paper,Paper Product 4,1382.07,3,0.25,-370.47
+CA-2021-114540,2023-07-30,2023-08-04,Customer_16,Consumer,West,Office Supplies,Envelopes,Envelopes Product 12,472.96,8,0.3,-114.26
+CA-2022-151222,2021-07-26,2021-07-30,Customer_3,Corporate,East,Office Supplies,Paper,Paper Product 5,1059.38,7,0.15,150.34
+CA-2024-121116,2022-01-04,2022-01-07,Customer_2,Consumer,East,Furniture,Labels,Labels Product 23,2424.72,10,0.2,-87.42
+CA-2022-168386,2022-06-06,2022-06-07,Customer_25,Home Office,East,Technology,Accessories,Accessories Product 34,2563.61,3,0.05,730.79
+CA-2021-128437,2021-03-02,2021-03-05,Customer_18,Consumer,East,Technology,Copiers,Copiers Product 18,1375.6,4,0.0,281.4
+CA-2023-161216,2023-10-13,2023-10-17,Customer_66,Corporate,West,Office Supplies,Binders,Binders Product 13,3438.42,12,0.1,820.27
+CA-2021-176499,2024-04-18,2024-04-21,Customer_22,Consumer,South,Office Supplies,Fasteners,Fasteners Product 28,2985.69,5,0.3,-759.49
+CA-2021-179599,2023-02-24,2023-02-28,Customer_26,Home Office,Central,Office Supplies,Paper,Paper Product 5,2252.52,1,0.2,-279.49
+CA-2024-138466,2024-05-21,2024-05-28,Customer_83,Home Office,Central,Office Supplies,Appliances,Appliances Product 8,907.72,6,0.15,101.91
+CA-2023-132154,2021-05-29,2021-05-31,Customer_85,Corporate,Central,Furniture,Labels,Labels Product 8,58.07,12,0.0,18.29
+CA-2022-160997,2024-03-08,2024-03-15,Customer_42,Consumer,East,Office Supplies,Envelopes,Envelopes Product 39,1068.75,4,0.0,286.73
+CA-2021-175228,2024-08-16,2024-08-20,Customer_88,Corporate,Central,Office Supplies,Binders,Binders Product 13,257.8,8,0.15,-28.61
+CA-2023-155212,2021-09-02,2021-09-03,Customer_58,Consumer,Central,Technology,Phones,Phones Product 16,2886.3,5,0.0,845.97
+CA-2021-160525,2022-08-06,2022-08-08,Customer_52,Consumer,East,Office Supplies,Paper,Paper Product 2,356.58,2,0.3,-38.95
+CA-2023-136002,2022-10-12,2022-10-19,Customer_45,Corporate,East,Technology,Machines,Machines Product 32,3065.48,7,0.1,487.22
+CA-2024-164662,2024-08-05,2024-08-06,Customer_48,Home Office,East,Furniture,Chairs,Chairs Product 4,4129.03,3,0.0,1643.61
+CA-2024-129667,2021-12-15,2021-12-16,Customer_25,Home Office,Central,Technology,Accessories,Accessories Product 45,4341.39,5,0.3,-1463.38
+CA-2021-139883,2021-06-03,2021-06-06,Customer_43,Home Office,South,Office Supplies,Paper,Paper Product 11,4625.04,10,0.15,-411.77
+CA-2023-119398,2024-04-11,2024-04-18,Customer_53,Home Office,South,Technology,Accessories,Accessories Product 34,2642.67,10,0.15,193.92
+CA-2023-142193,2023-09-16,2023-09-18,Customer_12,Corporate,Central,Technology,Accessories,Accessories Product 23,2796.99,14,0.05,623.29
+CA-2022-191090,2021-06-09,2021-06-10,Customer_64,Consumer,West,Furniture,Chairs,Chairs Product 30,4094.37,4,0.15,-383.4
+CA-2022-177401,2023-12-17,2023-12-22,Customer_41,Corporate,South,Technology,Copiers,Copiers Product 33,537.25,3,0.05,161.18
+CA-2024-159301,2024-06-24,2024-06-29,Customer_26,Corporate,West,Furniture,Labels,Labels Product 28,829.34,5,0.3,-146.65
+CA-2021-119305,2023-08-03,2023-08-04,Customer_96,Consumer,West,Furniture,Tables,Tables Product 12,1341.12,8,0.25,-155.21
+CA-2023-134809,2021-08-31,2021-09-05,Customer_11,Corporate,South,Furniture,Chairs,Chairs Product 26,2515.93,9,0.1,-85.67
+CA-2023-148467,2021-07-20,2021-07-21,Customer_84,Corporate,South,Furniture,Labels,Labels Product 13,2019.43,10,0.1,219.85
+CA-2024-167976,2023-06-07,2023-06-08,Customer_88,Consumer,West,Furniture,Chairs,Chairs Product 8,275.16,1,0.2,-33.06
+CA-2021-169747,2021-07-26,2021-07-29,Customer_29,Home Office,South,Office Supplies,Fasteners,Fasteners Product 7,1107.24,14,0.25,-215.38
+CA-2022-122417,2022-02-21,2022-02-24,Customer_82,Corporate,Central,Technology,Accessories,Accessories Product 7,933.54,12,0.2,-53.19
+CA-2023-190169,2022-05-04,2022-05-06,Customer_41,Home Office,East,Furniture,Chairs,Chairs Product 22,4500.35,3,0.0,1349.25
+CA-2024-143785,2021-02-12,2021-02-14,Customer_34,Consumer,West,Technology,Accessories,Accessories Product 39,1767.2,8,0.2,-352.91
+CA-2022-161940,2021-08-13,2021-08-14,Customer_3,Home Office,Central,Furniture,Furnishings,Furnishings Product 33,844.85,3,0.3,-271.9
+CA-2023-196493,2022-11-19,2022-11-23,Customer_63,Home Office,Central,Technology,Machines,Machines Product 43,2437.6,6,0.15,-294.78
+CA-2023-139470,2024-12-25,2024-12-28,Customer_67,Home Office,South,Furniture,Labels,Labels Product 44,2601.35,11,0.0,375.56
+CA-2024-128869,2024-09-12,2024-09-14,Customer_46,Corporate,East,Furniture,Furnishings,Furnishings Product 48,3482.07,7,0.1,41.41
+CA-2021-125407,2023-02-13,2023-02-19,Customer_14,Corporate,South,Technology,Copiers,Copiers Product 17,4552.53,6,0.1,306.42
+CA-2024-136208,2022-09-26,2022-09-28,Customer_6,Home Office,Central,Technology,Accessories,Accessories Product 28,3978.71,10,0.3,-446.8
+CA-2023-114442,2021-01-18,2021-01-22,Customer_88,Consumer,South,Technology,Copiers,Copiers Product 34,4833.69,10,0.2,-3.4
+CA-2023-163809,2022-08-14,2022-08-15,Customer_38,Consumer,South,Furniture,Chairs,Chairs Product 19,4129.1,2,0.0,1017.86
+CA-2021-156403,2022-12-23,2022-12-29,Customer_1,Consumer,Central,Furniture,Labels,Labels Product 19,3928.46,9,0.25,49.33
+CA-2022-111272,2024-12-31,2025-01-03,Customer_19,Home Office,West,Office Supplies,Supplies,Supplies Product 6,1461.1,1,0.15,226.3
+CA-2022-188932,2024-07-28,2024-08-01,Customer_55,Corporate,East,Office Supplies,Envelopes,Envelopes Product 39,1560.57,10,0.15,122.78
+CA-2023-175781,2021-10-13,2021-10-19,Customer_99,Consumer,Central,Furniture,Tables,Tables Product 36,1005.62,5,0.0,190.26
+CA-2024-171543,2022-01-11,2022-01-15,Customer_56,Consumer,West,Technology,Phones,Phones Product 45,1573.17,11,0.25,-263.87
+CA-2023-156055,2023-08-14,2023-08-18,Customer_53,Corporate,East,Technology,Accessories,Accessories Product 50,2110.38,13,0.05,442.26
+CA-2023-131804,2024-04-03,2024-04-08,Customer_48,Consumer,Central,Furniture,Tables,Tables Product 9,2020.68,1,0.15,236.91
+CA-2024-107123,2021-06-23,2021-06-24,Customer_35,Home Office,East,Office Supplies,Supplies,Supplies Product 7,4111.48,10,0.15,337.87
+CA-2021-115917,2024-04-12,2024-04-18,Customer_66,Home Office,East,Technology,Copiers,Copiers Product 34,729.32,12,0.15,-61.32
+CA-2022-139438,2024-07-10,2024-07-13,Customer_93,Consumer,South,Technology,Copiers,Copiers Product 8,345.04,3,0.2,22.07
+CA-2021-132401,2022-02-23,2022-02-24,Customer_61,Consumer,South,Office Supplies,Appliances,Appliances Product 8,1506.62,8,0.05,408.42
+CA-2023-180315,2024-10-27,2024-10-31,Customer_85,Home Office,East,Office Supplies,Binders,Binders Product 41,118.07,3,0.3,-14.95
+CA-2022-122383,2023-11-14,2023-11-20,Customer_90,Home Office,West,Office Supplies,Fasteners,Fasteners Product 19,1454.35,2,0.2,-75.79
+CA-2023-151273,2023-03-02,2023-03-08,Customer_14,Corporate,South,Office Supplies,Binders,Binders Product 2,1424.28,2,0.2,-118.46
+CA-2023-104467,2024-08-14,2024-08-20,Customer_85,Home Office,South,Furniture,Labels,Labels Product 9,2344.86,12,0.15,-98.32
+CA-2022-146890,2023-10-23,2023-10-30,Customer_65,Consumer,Central,Technology,Phones,Phones Product 33,323.2,11,0.05,42.2
+CA-2023-160225,2021-10-14,2021-10-17,Customer_98,Home Office,Central,Office Supplies,Appliances,Appliances Product 42,2423.89,8,0.2,-5.6
+CA-2023-116963,2024-11-30,2024-12-03,Customer_76,Home Office,Central,Technology,Phones,Phones Product 5,234.2,14,0.25,-53.22
+CA-2021-187197,2021-08-06,2021-08-10,Customer_87,Corporate,Central,Furniture,Chairs,Chairs Product 7,4499.97,3,0.25,-32.66
+CA-2024-108437,2021-05-07,2021-05-12,Customer_33,Consumer,East,Technology,Accessories,Accessories Product 29,3819.13,10,0.25,-87.06
+CA-2022-142094,2021-08-09,2021-08-15,Customer_58,Corporate,West,Technology,Copiers,Copiers Product 13,1269.95,8,0.25,-240.24
+CA-2022-197275,2021-11-28,2021-12-02,Customer_68,Consumer,East,Technology,Accessories,Accessories Product 41,4799.56,2,0.05,167.85
+CA-2022-100686,2023-01-07,2023-01-14,Customer_53,Home Office,East,Office Supplies,Binders,Binders Product 44,3652.59,12,0.25,-425.72
+CA-2022-127194,2024-03-14,2024-03-21,Customer_61,Home Office,Central,Office Supplies,Supplies,Supplies Product 36,4268.57,13,0.0,988.87
+CA-2024-109288,2024-03-11,2024-03-12,Customer_17,Home Office,Central,Furniture,Bookcases,Bookcases Product 32,1160.56,10,0.2,-116.9
+CA-2022-137997,2022-05-30,2022-06-03,Customer_91,Corporate,East,Furniture,Labels,Labels Product 5,2676.77,4,0.3,-521.09
+CA-2023-152326,2024-06-20,2024-06-21,Customer_70,Home Office,East,Technology,Phones,Phones Product 17,3269.63,1,0.1,249.87
+CA-2022-143848,2021-05-02,2021-05-04,Customer_27,Home Office,Central,Technology,Accessories,Accessories Product 16,2472.84,13,0.2,176.31
+CA-2021-145330,2021-05-25,2021-05-29,Customer_77,Home Office,East,Technology,Phones,Phones Product 9,1359.84,1,0.0,150.51
+CA-2022-185240,2022-12-19,2022-12-23,Customer_62,Corporate,West,Furniture,Bookcases,Bookcases Product 2,3870.33,13,0.05,717.0
+CA-2024-189383,2024-11-01,2024-11-07,Customer_3,Home Office,South,Furniture,Tables,Tables Product 50,1892.37,3,0.15,161.61
+CA-2022-115149,2023-06-16,2023-06-17,Customer_79,Corporate,Central,Furniture,Labels,Labels Product 28,4591.16,4,0.05,241.48
+CA-2021-129769,2023-04-26,2023-05-02,Customer_97,Home Office,East,Furniture,Chairs,Chairs Product 4,392.29,3,0.15,-27.78
+CA-2021-141173,2022-12-18,2022-12-23,Customer_84,Consumer,Central,Furniture,Furnishings,Furnishings Product 26,2398.72,2,0.25,-604.38
+CA-2023-171256,2022-02-26,2022-03-02,Customer_91,Home Office,Central,Furniture,Tables,Tables Product 46,1520.57,6,0.3,-280.66
+CA-2022-169054,2022-07-02,2022-07-05,Customer_90,Home Office,East,Furniture,Labels,Labels Product 27,3530.45,10,0.15,-144.98
+CA-2022-117974,2023-12-03,2023-12-05,Customer_40,Home Office,West,Furniture,Labels,Labels Product 47,4083.73,3,0.0,1606.43
+CA-2024-185184,2023-07-19,2023-07-20,Customer_3,Corporate,East,Office Supplies,Envelopes,Envelopes Product 38,1927.04,14,0.0,227.23
+CA-2024-164927,2021-02-08,2021-02-15,Customer_49,Corporate,South,Furniture,Chairs,Chairs Product 14,1902.84,11,0.15,66.12
+CA-2023-104103,2024-01-15,2024-01-22,Customer_45,Consumer,Central,Office Supplies,Art,Art Product 49,2958.88,13,0.0,598.53
+CA-2024-156039,2021-04-27,2021-05-04,Customer_14,Home Office,South,Technology,Machines,Machines Product 35,2322.88,10,0.25,-242.76
+CA-2023-121305,2023-02-20,2023-02-24,Customer_96,Consumer,West,Furniture,Labels,Labels Product 44,4755.33,2,0.05,1219.27
+CA-2023-144241,2024-03-15,2024-03-19,Customer_5,Home Office,Central,Office Supplies,Envelopes,Envelopes Product 43,1260.06,11,0.3,-149.36
+CA-2021-116293,2022-09-21,2022-09-26,Customer_85,Corporate,Central,Furniture,Tables,Tables Product 30,96.16,1,0.15,-10.95
+CA-2023-162941,2024-07-30,2024-08-06,Customer_72,Consumer,South,Furniture,Furnishings,Furnishings Product 6,1389.46,10,0.2,-146.99
+CA-2021-157729,2022-01-04,2022-01-07,Customer_99,Corporate,Central,Office Supplies,Binders,Binders Product 15,3155.39,3,0.3,-519.43
+CA-2021-130496,2021-08-23,2021-08-29,Customer_5,Consumer,South,Technology,Machines,Machines Product 3,2771.5,4,0.0,1068.44
+CA-2023-133743,2021-02-03,2021-02-09,Customer_46,Home Office,East,Technology,Copiers,Copiers Product 23,554.73,9,0.15,-50.51
+CA-2021-131061,2022-02-22,2022-02-25,Customer_74,Corporate,South,Furniture,Tables,Tables Product 19,723.97,6,0.2,26.39
+CA-2023-153495,2024-08-28,2024-08-31,Customer_61,Corporate,East,Furniture,Labels,Labels Product 3,1461.45,3,0.2,-281.09
+CA-2022-141039,2023-11-13,2023-11-19,Customer_100,Home Office,Central,Furniture,Tables,Tables Product 38,172.67,12,0.05,24.06
+CA-2021-110133,2022-04-05,2022-04-10,Customer_65,Home Office,South,Technology,Accessories,Accessories Product 34,3993.05,10,0.15,290.53
+CA-2024-141541,2022-07-06,2022-07-08,Customer_74,Corporate,West,Office Supplies,Binders,Binders Product 50,4887.6,4,0.15,-149.34
+CA-2021-190842,2022-05-09,2022-05-13,Customer_94,Corporate,Central,Furniture,Labels,Labels Product 36,2533.16,6,0.25,-328.69
+CA-2022-158847,2023-05-08,2023-05-10,Customer_73,Consumer,West,Office Supplies,Paper,Paper Product 38,3332.85,10,0.1,629.1
+CA-2023-141136,2021-08-30,2021-08-31,Customer_53,Corporate,West,Technology,Phones,Phones Product 41,4408.39,4,0.05,1269.27
+CA-2021-121859,2021-09-05,2021-09-09,Customer_34,Home Office,South,Technology,Accessories,Accessories Product 9,4348.6,14,0.15,-512.35
+CA-2022-109570,2021-09-29,2021-10-04,Customer_68,Corporate,South,Office Supplies,Binders,Binders Product 26,3487.67,4,0.25,-652.13
+CA-2023-144124,2024-04-26,2024-05-01,Customer_79,Consumer,East,Furniture,Labels,Labels Product 29,4554.26,11,0.15,442.72
+CA-2024-137917,2023-09-05,2023-09-11,Customer_18,Home Office,West,Technology,Accessories,Accessories Product 10,4479.04,10,0.2,-398.8
+CA-2024-149725,2022-10-19,2022-10-23,Customer_23,Home Office,Central,Furniture,Chairs,Chairs Product 20,2471.53,1,0.2,-110.47
+CA-2024-137389,2022-10-24,2022-10-28,Customer_41,Consumer,West,Furniture,Chairs,Chairs Product 28,2600.48,10,0.2,-274.84
+CA-2023-137328,2021-12-06,2021-12-07,Customer_37,Corporate,South,Office Supplies,Binders,Binders Product 11,1449.51,5,0.2,37.75
+CA-2022-187350,2022-07-25,2022-07-27,Customer_13,Consumer,West,Furniture,Furnishings,Furnishings Product 3,4799.68,9,0.2,190.54
+CA-2021-164011,2021-02-22,2021-02-25,Customer_27,Corporate,South,Technology,Phones,Phones Product 34,639.63,8,0.1,144.17
+CA-2021-158249,2023-06-05,2023-06-09,Customer_34,Consumer,West,Office Supplies,Paper,Paper Product 43,591.15,6,0.3,-192.88
+CA-2022-195336,2021-06-02,2021-06-05,Customer_21,Home Office,Central,Office Supplies,Fasteners,Fasteners Product 41,3680.25,11,0.3,-1206.29
+CA-2023-105027,2023-06-07,2023-06-08,Customer_91,Home Office,Central,Furniture,Furnishings,Furnishings Product 43,4189.8,11,0.0,1612.05
+CA-2021-132232,2021-10-08,2021-10-13,Customer_49,Consumer,West,Office Supplies,Fasteners,Fasteners Product 10,2427.69,3,0.25,-305.85
+CA-2022-126027,2024-07-24,2024-07-25,Customer_67,Home Office,West,Furniture,Tables,Tables Product 5,2458.55,10,0.05,585.13
+CA-2021-154808,2024-11-09,2024-11-12,Customer_79,Corporate,West,Technology,Machines,Machines Product 31,2657.0,3,0.1,537.27
+CA-2023-187552,2023-09-21,2023-09-25,Customer_81,Corporate,Central,Technology,Phones,Phones Product 19,491.7,2,0.3,-59.41
+CA-2024-158611,2022-10-29,2022-10-31,Customer_85,Corporate,East,Furniture,Tables,Tables Product 21,3306.46,6,0.25,-514.4
+CA-2022-163404,2023-09-29,2023-10-04,Customer_53,Home Office,West,Furniture,Labels,Labels Product 18,2542.36,14,0.3,-577.87
